@@ -1,0 +1,3928 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//lite-arr-cal//Voice Calendar//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Календарь русских озвучек
+X-WR-RECALC:0
+X-WR-GENERATED-AT:2026-12-04T17:54:28Z
+BEGIN:VEVENT
+UID:471888fc0d7abb5b@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261127
+DURATION:P1D
+SUMMARY:Токийские мстители: Битва трёх небож
+ ителей e09 — AnimeVost
+DESCRIPTION:Tokyo Revengers: Santen Sensou-hen
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:fact
+X-TITLE-KEY:токийские мстители битва трех неб
+ ожителей
+END:VEVENT
+BEGIN:VEVENT
+UID:67ac23a85ae8ebec@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261127
+DURATION:P1D
+SUMMARY:Социальная расплата — Viruse Project
+DESCRIPTION:The Social Reckoning
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Viruse Project
+X-KIND:fact
+X-TITLE-KEY:социальная расплата
+END:VEVENT
+BEGIN:VEVENT
+UID:99e6c4f280e1aa89@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261127
+DURATION:P1D
+SUMMARY:Сулис 1907 — Viruse Project
+DESCRIPTION:Sulis 1907
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Viruse Project
+X-KIND:fact
+X-TITLE-KEY:сулис 1907
+END:VEVENT
+BEGIN:VEVENT
+UID:bdb5ae2a7ac2a2e8@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261127
+DURATION:P1D
+SUMMARY:НОКТЮРН s01e05 — Кубик в Кубе
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Кубик в Кубе
+X-KIND:fact
+X-TITLE-KEY:ноктюрн
+END:VEVENT
+BEGIN:VEVENT
+UID:853f0cddfff1a3bd@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261128
+DURATION:P1D
+SUMMARY:Военная хроника Ромелии e09 — AnimeVost
+DESCRIPTION:Romelia Senki
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:fact
+X-TITLE-KEY:военная хроника ромелии
+END:VEVENT
+BEGIN:VEVENT
+UID:d4bece93e1324f6c@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261128
+DURATION:P1D
+SUMMARY:За гранью времени e50 — AnimeVost
+DESCRIPTION:Guangyin Zhi Wai
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:fact
+X-TITLE-KEY:за гранью времени
+END:VEVENT
+BEGIN:VEVENT
+UID:9bcae432243e145b@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261128
+DURATION:P1D
+SUMMARY:Магический исследователь e10 — AnimeVost
+DESCRIPTION:Magical★Explorer
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:fact
+X-TITLE-KEY:магический исследователь
+END:VEVENT
+BEGIN:VEVENT
+UID:a3001ac5b29637cb@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261128
+DURATION:P1D
+SUMMARY:Маска вермильона e08 — AnimeVost
+DESCRIPTION:Shuiro no Kamen
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:fact
+X-TITLE-KEY:маска вермильона
+END:VEVENT
+BEGIN:VEVENT
+UID:b05b1443d124712b@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261128
+DURATION:P1D
+SUMMARY:Одолженная мной магия будет принуди
+ тельно изъята посредством возобновляем
+ ого кредита e09 — AnimeVost
+DESCRIPTION:Kashita Maryoku wa "Revo Barai" de Kyousei Choushuu
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:fact
+X-TITLE-KEY:одолженная мной магия будет прину
+ дительно изъята посредством возобновля
+ емого кредита
+END:VEVENT
+BEGIN:VEVENT
+UID:911cd84978a837a5@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261128
+DURATION:P1D
+SUMMARY:Переродившаяся великая святая скрыв
+ ает\, что она святая e10 — AnimeVost
+DESCRIPTION:Tensei shita Daiseijo wa\, Seijo de Aru Koto wo Hitakakusu
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:fact
+X-TITLE-KEY:переродившаяся великая святая скр
+ ывает что она святая
+END:VEVENT
+BEGIN:VEVENT
+UID:5bc36cb984386c00@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261128
+DURATION:P1D
+SUMMARY:Ранма 1/2 (2024) s03e09 — AnimeVost
+DESCRIPTION:Ranma ½ (2024) 3rd Season
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:fact
+X-TITLE-KEY:ранма 1 2 2024
+END:VEVENT
+BEGIN:VEVENT
+UID:f7e5d20c55dff667@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261128
+DURATION:P1D
+SUMMARY:Шальной последний босс явился! s02e10 —
+  AnimeVost
+DESCRIPTION:Yasei no Last Boss ga Arawareta! 2nd Season
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:fact
+X-TITLE-KEY:шальной последний босс явился
+END:VEVENT
+BEGIN:VEVENT
+UID:cbf0aa83f359cd72@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261129
+DURATION:P1D
+SUMMARY:Аой Асито s02e09 — AnimeVost
+DESCRIPTION:Ao Ashi Season 2
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:fact
+X-TITLE-KEY:аой асито
+END:VEVENT
+BEGIN:VEVENT
+UID:ac28d640980ce9de@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261129
+DURATION:P1D
+SUMMARY:Во всеоружии: Сила артефактов e10 — Anim
+ eVost
+DESCRIPTION:Tempal: Item no Chikara
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:fact
+X-TITLE-KEY:во всеоружии сила артефактов
+END:VEVENT
+BEGIN:VEVENT
+UID:17ddbc514fa78077@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261129
+DURATION:P1D
+SUMMARY:Голубая шкатулка s02e08 — AnimeVost
+DESCRIPTION:Ao no Hako Season 2
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:fact
+X-TITLE-KEY:голубая шкатулка
+END:VEVENT
+BEGIN:VEVENT
+UID:e4cdd08484e36b27@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261129
+DURATION:P1D
+SUMMARY:Кресло-танк e09 — AnimeVost
+DESCRIPTION:Tank Chair
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:fact
+X-TITLE-KEY:кресло танк
+END:VEVENT
+BEGIN:VEVENT
+UID:05eafc5d871d42bf@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261129
+DURATION:P1D
+SUMMARY:Несмотря на то\, что я очень робкая бл
+ агородная девушка\, я приняла пари от сво
+ его хитрого жениха e09 — AnimeVost
+DESCRIPTION:Yowaki Max Reijou nanoni\, Ratsuwan Konyakusha-sama no Kake ni 
+ Notte Shimatta
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:fact
+X-TITLE-KEY:несмотря на то что я очень робкая б
+ лагородная девушка я приняла пари от сво
+ его хитрого жениха
+END:VEVENT
+BEGIN:VEVENT
+UID:e884a81f192f1ae5@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261129
+DURATION:P1D
+SUMMARY:Операция: Семейка Ёдзакура s02e20 — AnimeV
+ ost
+DESCRIPTION:Yozakura-san Chi no Daisakusen 2nd Season
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:fact
+X-TITLE-KEY:операция семейка едзакура
+END:VEVENT
+BEGIN:VEVENT
+UID:45d8037e66948251@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261129
+DURATION:P1D
+SUMMARY:Перерождение в аристократа со спосо
+ бностью анализа s03e10 — AnimeVost
+DESCRIPTION:Tensei Kizoku\, Kantei Skill de Nariagaru 3rd Season
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:fact
+X-TITLE-KEY:перерождение в аристократа со спо
+ собностью анализа
+END:VEVENT
+BEGIN:VEVENT
+UID:0ebc759ee4f54549@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261129
+DURATION:P1D
+SUMMARY:Пощади меня\, великий господин! s03e16 —
+  AnimeVost
+DESCRIPTION:Da Wang Rao Ming 3
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:fact
+X-TITLE-KEY:пощади меня великий господин
+END:VEVENT
+BEGIN:VEVENT
+UID:f30f0a1c587bfb91@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261129
+DURATION:P1D
+SUMMARY:Прохождение параллельного мира вмес
+ те с богиней\, у которой нет последовател
+ ей: Слабейший маг среди одноклассников e0
+ 8 — AnimeVost
+DESCRIPTION:Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:fact
+X-TITLE-KEY:прохождение параллельного мира вм
+ есте с богиней у которой нет последовате
+ лей слабейший маг среди одноклассников
+END:VEVENT
+BEGIN:VEVENT
+UID:fc1e413a9d7b48ba@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261129
+DURATION:P1D
+SUMMARY:Путь аса: Второй акт s02e21 — AnimeVost
+DESCRIPTION:Diamond no Ace: Act II Second Season
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:fact
+X-TITLE-KEY:путь аса второй акт
+END:VEVENT
+BEGIN:VEVENT
+UID:10257a648626bda6@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261129
+DURATION:P1D
+SUMMARY:Я очнулся будучи пилотом сильнейшег
+ о космического корабля\, а потому решил с
+ тать межгалактическим наёмником e09 — Anime
+ Vost
+DESCRIPTION:Reborn as a Space Mercenary: I Woke Up Piloting the Strongest S
+ tarship!
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:fact
+X-TITLE-KEY:я очнулся будучи пилотом сильнейш
+ его космического корабля а потому решил 
+ стать межгалактическим наемником
+END:VEVENT
+BEGIN:VEVENT
+UID:cd934c5d6abf3554@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261129
+DURATION:P1D
+SUMMARY:12 12 12 s01e04 — LostFilm
+DESCRIPTION:12 12 12
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:LostFilm
+X-KIND:fact
+X-TITLE-KEY:12 12 12
+END:VEVENT
+BEGIN:VEVENT
+UID:49a90e59db8ac23a@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261129
+DURATION:P1D
+SUMMARY:Бегущий по лезвию 2099 s01e02 — LostFilm
+DESCRIPTION:Blade Runner 2099
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:LostFilm
+X-KIND:fact
+X-TITLE-KEY:бегущий по лезвию 2099
+END:VEVENT
+BEGIN:VEVENT
+UID:d87151a3a6273c27@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261129
+DURATION:P1D
+SUMMARY:Декстер: Воскрешение s02e05 — LostFilm
+DESCRIPTION:Dexter: Resurrection
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:LostFilm
+X-KIND:fact
+X-TITLE-KEY:декстер воскрешение
+END:VEVENT
+BEGIN:VEVENT
+UID:66792552965beb8d@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261129
+DURATION:P1D
+SUMMARY:Король Талсы s04e07 — LostFilm
+DESCRIPTION:Tulsa King
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:LostFilm
+X-KIND:fact
+X-TITLE-KEY:король талсы
+END:VEVENT
+BEGIN:VEVENT
+UID:fa63b6543eead01c@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261129
+DURATION:P1D
+SUMMARY:Шершни s04e02 — LostFilm
+DESCRIPTION:Yellowjackets
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:LostFilm
+X-KIND:fact
+X-TITLE-KEY:шершни
+END:VEVENT
+BEGIN:VEVENT
+UID:488a883f7d076f2e@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261129
+DURATION:P1D
+SUMMARY:Глиноликий — Viruse Project
+DESCRIPTION:Clayface
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Viruse Project
+X-KIND:fact
+X-TITLE-KEY:глиноликий
+END:VEVENT
+BEGIN:VEVENT
+UID:00643b390096f332@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261130
+DURATION:P1D
+SUMMARY:Магический исследователь e10 — AniLiberty
+DESCRIPTION:Magical★Explorer
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AniLiberty
+X-KIND:fact
+X-TITLE-KEY:магический исследователь
+END:VEVENT
+BEGIN:VEVENT
+UID:1843b0a0a106aa8d@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261130
+DURATION:P1D
+SUMMARY:Невероятные приключения ДжоДжо: Гон
+ ка «Стальной шар» e11 — AniLiberty
+DESCRIPTION:Steel Ball Run: JoJo no Kimyou na Bouken
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AniLiberty
+X-KIND:fact
+X-TITLE-KEY:невероятные приключения джоджо го
+ нка стальной шар
+END:VEVENT
+BEGIN:VEVENT
+UID:ac9f7b5dca3706f4@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261130
+DURATION:P1D
+SUMMARY:Прохождение параллельного мира вмес
+ те с богиней\, у которой нет последовател
+ ей: Слабейший маг среди одноклассников e0
+ 8 — AniLiberty
+DESCRIPTION:Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AniLiberty
+X-KIND:fact
+X-TITLE-KEY:прохождение параллельного мира вм
+ есте с богиней у которой нет последовате
+ лей слабейший маг среди одноклассников
+END:VEVENT
+BEGIN:VEVENT
+UID:51aaa5be670bb623@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261130
+DURATION:P1D
+SUMMARY:Токийские мстители: Арка Трёх Небожи
+ телей e09 — AniLiberty
+DESCRIPTION:Tokyo Revengers: Santen Sensou-hen
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AniLiberty
+X-KIND:fact
+X-TITLE-KEY:токийские мстители арка трех небо
+ жителей
+END:VEVENT
+BEGIN:VEVENT
+UID:46f8aa7850ffbc53@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261130
+DURATION:P1D
+SUMMARY:Я очнулся будучи пилотом сильнейшег
+ о космического корабля\, а потому решил с
+ тать межгалактическим наёмником e09 — AniLi
+ berty
+DESCRIPTION:Mezametara Saikyou Soubi to Uchuusenmochi Datta node\, Ikkodate
+  Mezashite Youhei toshite Jiyuu ni Ikitai
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AniLiberty
+X-KIND:fact
+X-TITLE-KEY:я очнулся будучи пилотом сильнейш
+ его космического корабля а потому решил 
+ стать межгалактическим наемником
+END:VEVENT
+BEGIN:VEVENT
+UID:9a970482f46b9c54@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261130
+DURATION:P1D
+SUMMARY:Коллекционер ужасов e08 — AnimeVost
+DESCRIPTION:Kyoufu Collector
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:fact
+X-TITLE-KEY:коллекционер ужасов
+END:VEVENT
+BEGIN:VEVENT
+UID:6a3f1c6938a4832f@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261130
+DURATION:P1D
+SUMMARY:Отель для нелюдей s02e09 — AnimeVost
+DESCRIPTION:Hotel Inhumans 2
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:fact
+X-TITLE-KEY:отель для нелюдей
+END:VEVENT
+BEGIN:VEVENT
+UID:4036e3e72a41126e@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261130
+DURATION:P1D
+SUMMARY:Противостояние святого e169 — AnimeVost
+DESCRIPTION:Xian Ni
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:fact
+X-TITLE-KEY:противостояние святого
+END:VEVENT
+BEGIN:VEVENT
+UID:b7b5da9ef603673d@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261130
+DURATION:P1D
+SUMMARY:Путешествие к Бессмертию e198 — AnimeVost
+DESCRIPTION:FanRen Xiu Xian Chuan
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:fact
+X-TITLE-KEY:путешествие к бессмертию
+END:VEVENT
+BEGIN:VEVENT
+UID:c3d0b431e9af70cd@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261130
+DURATION:P1D
+SUMMARY:Я ведьма\, которую возлюбленный попр
+ осил создать любовное зелье e09 — AnimeVost
+DESCRIPTION:Doumo\, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:fact
+X-TITLE-KEY:я ведьма которую возлюбленный поп
+ росил создать любовное зелье
+END:VEVENT
+BEGIN:VEVENT
+UID:ddb89eb5f754c393@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261130
+DURATION:P1D
+SUMMARY:Я перевоплотился в гоблина\, вопросы 
+ есть? e09 — AnimeVost
+DESCRIPTION:Tensei Goblin dakedo Shitsumon Aru?
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:fact
+X-TITLE-KEY:я перевоплотился в гоблина вопрос
+ ы есть
+END:VEVENT
+BEGIN:VEVENT
+UID:d4cc3e5f4151ce1f@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261130
+DURATION:P1D
+SUMMARY:Дорогуша s02e02 — LostFilm
+DESCRIPTION:Sweetpea
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:LostFilm
+X-KIND:fact
+X-TITLE-KEY:дорогуша
+END:VEVENT
+BEGIN:VEVENT
+UID:1e6782c5294f11b0@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261130
+DURATION:P1D
+SUMMARY:Ноктюрн s01e06 — LostFilm
+DESCRIPTION:Nocturne
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:LostFilm
+X-KIND:fact
+X-TITLE-KEY:ноктюрн
+END:VEVENT
+BEGIN:VEVENT
+UID:b00848f1c1eaa19a@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261130
+DURATION:P1D
+SUMMARY:Перси Джексон и Олимпийцы s03e04 — LostFilm
+DESCRIPTION:Percy Jackson and The Olympians
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:LostFilm
+X-KIND:fact
+X-TITLE-KEY:перси джексон и олимпийцы
+END:VEVENT
+BEGIN:VEVENT
+UID:6f07681c3bb15fbb@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261130
+DURATION:P1D
+SUMMARY:НОКТЮРН s01e06 — Кубик в Кубе
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Кубик в Кубе
+X-KIND:fact
+X-TITLE-KEY:ноктюрн
+END:VEVENT
+BEGIN:VEVENT
+UID:f9719b5573e77331@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261201
+DURATION:P1D
+SUMMARY:Военная хроника Ромелии e09 — AniLiberty
+DESCRIPTION:Romelia Senki
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AniLiberty
+X-KIND:fact
+X-TITLE-KEY:военная хроника ромелии
+END:VEVENT
+BEGIN:VEVENT
+UID:eaf31f894f8933bd@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261201
+DURATION:P1D
+SUMMARY:Герб демонов e05 — AniLiberty
+DESCRIPTION:Demons' Crest
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AniLiberty
+X-KIND:fact
+X-TITLE-KEY:герб демонов
+END:VEVENT
+BEGIN:VEVENT
+UID:beda60b6003c94ab@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261201
+DURATION:P1D
+SUMMARY:Некий ITEM тёмной стороны e08 — AniLiberty
+DESCRIPTION:Toaru Anbu no Item
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AniLiberty
+X-KIND:fact
+X-TITLE-KEY:некий item темной стороны
+END:VEVENT
+BEGIN:VEVENT
+UID:e5709274d127816a@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261201
+DURATION:P1D
+SUMMARY:Шальной последний босс явился! 2 e10 — 
+ AniLiberty
+DESCRIPTION:Yasei no Last Boss ga Arawareta! 2nd Season
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AniLiberty
+X-KIND:fact
+X-TITLE-KEY:шальной последний босс явился 2
+END:VEVENT
+BEGIN:VEVENT
+UID:ddeb882fcf7f668e@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261201
+DURATION:P1D
+SUMMARY:Безжалостная леди Ния Листон: Единст
+ венная в своём роде история воительницы-
+ богоубийцы\, перевоплотившейся в болезн
+ енную аристократку e09 — AnimeVost
+DESCRIPTION:Nia Liston: The Merciless Maiden
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:fact
+X-TITLE-KEY:безжалостная леди ния листон един
+ ственная в своем роде история воительни
+ цы богоубийцы перевоплотившейся в болез
+ ненную аристократку
+END:VEVENT
+BEGIN:VEVENT
+UID:2b9cc875f50e9f9d@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261201
+DURATION:P1D
+SUMMARY:Вечная воля s04e22 — AnimeVost
+DESCRIPTION:Yi Nian Yong Heng: Wanjie Ji
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:fact
+X-TITLE-KEY:вечная воля
+END:VEVENT
+BEGIN:VEVENT
+UID:c31e458adc0a4c7e@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261201
+DURATION:P1D
+SUMMARY:Изгнанный читер-чародей наслаждаетс
+ я беззаботной второй жизнью e09 — AnimeVost
+DESCRIPTION:The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:fact
+X-TITLE-KEY:изгнанный читер чародей наслаждае
+ тся беззаботной второй жизнью
+END:VEVENT
+BEGIN:VEVENT
+UID:481203a925d95254@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261201
+DURATION:P1D
+SUMMARY:Красная река e22 — AnimeVost
+DESCRIPTION:Sora wa Akai Kawa no Hotori
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:fact
+X-TITLE-KEY:красная река
+END:VEVENT
+BEGIN:VEVENT
+UID:ca325a763cf51574@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261201
+DURATION:P1D
+SUMMARY:Пожиратель звёзд e252 — AnimeVost
+DESCRIPTION:Tunshi Xingkong
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:fact
+X-TITLE-KEY:пожиратель звезд
+END:VEVENT
+BEGIN:VEVENT
+UID:439fff6d4feefd52@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261201
+DURATION:P1D
+SUMMARY:Институт s02e04 — LostFilm
+DESCRIPTION:Institute
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:LostFilm
+X-KIND:fact
+X-TITLE-KEY:институт
+END:VEVENT
+BEGIN:VEVENT
+UID:936168d6ab1c61fc@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261201
+DURATION:P1D
+SUMMARY:Маршалы s02e08 — LostFilm
+DESCRIPTION:Marshals
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:LostFilm
+X-KIND:fact
+X-TITLE-KEY:маршалы
+END:VEVENT
+BEGIN:VEVENT
+UID:0160cf55a5b1a556@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261201
+DURATION:P1D
+SUMMARY:Баба-яга s01e08 — Viruse Project
+DESCRIPTION:Yaga
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Viruse Project
+X-KIND:fact
+X-TITLE-KEY:баба яга
+END:VEVENT
+BEGIN:VEVENT
+UID:c9a118d516d8def5@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261201
+DURATION:P1D
+SUMMARY:КАНК ПРО СИНЕМУ (Кино глазами Канк) s01
+ e01 — Кубик в Кубе
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Кубик в Кубе
+X-KIND:fact
+X-TITLE-KEY:канк про синему кино глазами канк
+END:VEVENT
+BEGIN:VEVENT
+UID:b6b296e9da4f52e3@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261201
+DURATION:P1D
+SUMMARY:КАНК ПРО СИНЕМУ (Кино глазами Канк) s01
+ e02 — Кубик в Кубе
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Кубик в Кубе
+X-KIND:fact
+X-TITLE-KEY:канк про синему кино глазами канк
+END:VEVENT
+BEGIN:VEVENT
+UID:826b0f1b86312005@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261201
+DURATION:P1D
+SUMMARY:КАНК ПРО СИНЕМУ (Кино глазами Канк) s01
+ e03 — Кубик в Кубе
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Кубик в Кубе
+X-KIND:fact
+X-TITLE-KEY:канк про синему кино глазами канк
+END:VEVENT
+BEGIN:VEVENT
+UID:c6d6902f9f5b73b7@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261202
+DURATION:P1D
+SUMMARY:Аой Ашито 2 e09 — AniLiberty
+DESCRIPTION:Aoashi Season 2
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AniLiberty
+X-KIND:fact
+X-TITLE-KEY:аой ашито 2
+END:VEVENT
+BEGIN:VEVENT
+UID:50b8fd55ba2f88ef@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261202
+DURATION:P1D
+SUMMARY:Издалека e09 — AniLiberty
+DESCRIPTION:Kanata kara
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AniLiberty
+X-KIND:fact
+X-TITLE-KEY:издалека
+END:VEVENT
+BEGIN:VEVENT
+UID:273025329c7ea26c@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261202
+DURATION:P1D
+SUMMARY:Отель для нелюдей 2 e09 — AniLiberty
+DESCRIPTION:Hotel Inhumans 2nd Season
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AniLiberty
+X-KIND:fact
+X-TITLE-KEY:отель для нелюдей 2
+END:VEVENT
+BEGIN:VEVENT
+UID:91034656a1cc9b3c@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261202
+DURATION:P1D
+SUMMARY:Ранма 1/2 (2024) 3 e09 — AniLiberty
+DESCRIPTION:Ranma ½ (2024) 3rd Season
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AniLiberty
+X-KIND:fact
+X-TITLE-KEY:ранма 1 2 2024 3
+END:VEVENT
+BEGIN:VEVENT
+UID:bd188a230aff8242@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261202
+DURATION:P1D
+SUMMARY:Семь рыцарей королевства Марронье e09
+  — AniLiberty
+DESCRIPTION:Marronnier Oukoku no Shichinin no Kishi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AniLiberty
+X-KIND:fact
+X-TITLE-KEY:семь рыцарей королевства марронье
+END:VEVENT
+BEGIN:VEVENT
+UID:f9307fc8bfaa8fce@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261202
+DURATION:P1D
+SUMMARY:Фантазии Речных заводей e09 — AniLiberty
+DESCRIPTION:Gensou Suikoden
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AniLiberty
+X-KIND:fact
+X-TITLE-KEY:фантазии речных заводей
+END:VEVENT
+BEGIN:VEVENT
+UID:b4e28526462925b3@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261202
+DURATION:P1D
+SUMMARY:Я перевоплотился в гоблина\, вопросы 
+ есть? e09 — AniLiberty
+DESCRIPTION:Tensei Goblin dakedo Shitsumon Aru?
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AniLiberty
+X-KIND:fact
+X-TITLE-KEY:я перевоплотился в гоблина вопрос
+ ы есть
+END:VEVENT
+BEGIN:VEVENT
+UID:043c25687f57b19a@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261202
+DURATION:P1D
+SUMMARY:Детектив уже мёртв s02e09 — AnimeVost
+DESCRIPTION:Tantei wa Mou\, Shindeiru. Season 2
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:fact
+X-TITLE-KEY:детектив уже мертв
+END:VEVENT
+BEGIN:VEVENT
+UID:2dd4a830ece66f15@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261202
+DURATION:P1D
+SUMMARY:Магия вернувшегося должна быть особ
+ енной s02e09 — AnimeVost
+DESCRIPTION:Kikansha no Mahou wa Tokubetsu desu 2nd Season
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:fact
+X-TITLE-KEY:магия вернувшегося должна быть ос
+ обенной
+END:VEVENT
+BEGIN:VEVENT
+UID:86718f0eb551ff2e@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261202
+DURATION:P1D
+SUMMARY:Не слишком ли ты сладкая\, Бог соли Са
+ то? e07 — AnimeVost
+DESCRIPTION:Shiotaiou no Satou-san ga Ore ni dake Amai
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:fact
+X-TITLE-KEY:не слишком ли ты сладкая бог соли с
+ ато
+END:VEVENT
+BEGIN:VEVENT
+UID:571728f47f6d5b84@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261202
+DURATION:P1D
+SUMMARY:О моём перерождении в меч s02e10 — AnimeVost
+DESCRIPTION:Tensei shitara Ken deshita II
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:fact
+X-TITLE-KEY:о моем перерождении в меч
+END:VEVENT
+BEGIN:VEVENT
+UID:9755f7ddddced6c1@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261202
+DURATION:P1D
+SUMMARY:Сасаки и Пи s02e09 — AnimeVost
+DESCRIPTION:Sasaki to Pii-chan Season 2
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:fact
+X-TITLE-KEY:сасаки и пи
+END:VEVENT
+BEGIN:VEVENT
+UID:13dff7062819f879@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261202
+DURATION:P1D
+SUMMARY:Сильнейшая ведьма в мире стартовала 
+ e09 — AnimeVost
+DESCRIPTION:Sekai Saikyou no Majo\, Hajimemashita
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:fact
+X-TITLE-KEY:сильнейшая ведьма в мире стартова
+ ла
+END:VEVENT
+BEGIN:VEVENT
+UID:da129421150324ba@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261202
+DURATION:P1D
+SUMMARY:Город Бога: Борьба накаляется s02e04 — L
+ ostFilm
+DESCRIPTION:City of God: The Fight Rages On
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:LostFilm
+X-KIND:fact
+X-TITLE-KEY:город бога борьба накаляется
+END:VEVENT
+BEGIN:VEVENT
+UID:666aa55bebc70770@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261202
+DURATION:P1D
+SUMMARY:Дорогуша s02e03 — LostFilm
+DESCRIPTION:Sweetpea
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:LostFilm
+X-KIND:fact
+X-TITLE-KEY:дорогуша
+END:VEVENT
+BEGIN:VEVENT
+UID:6a621400b10c2475@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261202
+DURATION:P1D
+SUMMARY:Падение и взлёт Реджи Динкинса s02e04 —
+  Viruse Project
+DESCRIPTION:The Fall and Rise of Reggie Dinkins
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Viruse Project
+X-KIND:fact
+X-TITLE-KEY:падение и взлет реджи динкинса
+END:VEVENT
+BEGIN:VEVENT
+UID:2b06c52d3f8e2b22@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261202
+DURATION:P1D
+SUMMARY:Твоё Рождество или моё? — Viruse Project
+DESCRIPTION:Your Christmas or Mine?
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Viruse Project
+X-KIND:fact
+X-TITLE-KEY:твое рождество или мое
+END:VEVENT
+BEGIN:VEVENT
+UID:e625f1681da05d5c@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261203
+DURATION:P1D
+SUMMARY:Ночь дурака e03 — AniLiberty
+DESCRIPTION:Fool Night
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AniLiberty
+X-KIND:fact
+X-TITLE-KEY:ночь дурака
+END:VEVENT
+BEGIN:VEVENT
+UID:54f9a7d72c7c7b1c@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261203
+DURATION:P1D
+SUMMARY:Операция: Семейка Ёдзакура 2. Часть 2 e
+ 08 — AniLiberty
+DESCRIPTION:Yozakura-san Chi no Daisakusen 2nd Season Part 2
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AniLiberty
+X-KIND:fact
+X-TITLE-KEY:операция семейка едзакура 2 часть 2
+END:VEVENT
+BEGIN:VEVENT
+UID:9e604e772cf66f54@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261203
+DURATION:P1D
+SUMMARY:Путь аса: Акт II 2. Часть 2 e08 — AniLiberty
+DESCRIPTION:Diamond no Ace: Act II Second Season Part 2
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AniLiberty
+X-KIND:fact
+X-TITLE-KEY:путь аса акт ii 2 часть 2
+END:VEVENT
+BEGIN:VEVENT
+UID:d52211e53c2c889a@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261203
+DURATION:P1D
+SUMMARY:Волшебник ледяного клинка правит ми
+ ром s02e09 — AnimeVost
+DESCRIPTION:Hyouken no Majutsushi ga Sekai wo Suberu II
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:fact
+X-TITLE-KEY:волшебник ледяного клинка правит 
+ миром
+END:VEVENT
+BEGIN:VEVENT
+UID:217d4ee609138eb9@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261203
+DURATION:P1D
+SUMMARY:Изгнанный реинкарнированный тяжёлы
+ й рыцарь не имеет себе равных в знаниях и
+ гры e23 — AnimeVost
+DESCRIPTION:Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:fact
+X-TITLE-KEY:изгнанный реинкарнированный тяже
+ лый рыцарь не имеет себе равных в знания
+ х игры
+END:VEVENT
+BEGIN:VEVENT
+UID:317ff4511a62e970@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261203
+DURATION:P1D
+SUMMARY:Ледяная стена s02e10 — AnimeVost
+DESCRIPTION:Koori no Jouheki 2nd Season
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:fact
+X-TITLE-KEY:ледяная стена
+END:VEVENT
+BEGIN:VEVENT
+UID:757344df1ea1cb63@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261203
+DURATION:P1D
+SUMMARY:Фантазии Речных заводей e09 — AnimeVost
+DESCRIPTION:Gensou Suikoden
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:fact
+X-TITLE-KEY:фантазии речных заводей
+END:VEVENT
+BEGIN:VEVENT
+UID:4a91d751cdf4990f@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261203
+DURATION:P1D
+SUMMARY:Уличный боец — LostFilm
+DESCRIPTION:Street Fighter
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:LostFilm
+X-KIND:fact
+X-TITLE-KEY:уличный боец
+END:VEVENT
+BEGIN:VEVENT
+UID:00a7df7880ff6c02@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261203
+DURATION:P1D
+SUMMARY:Черный снег s01e01 — LostFilm
+DESCRIPTION:Black Snow
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:LostFilm
+X-KIND:fact
+X-TITLE-KEY:черный снег
+END:VEVENT
+BEGIN:VEVENT
+UID:95a2da305df2474b@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261203
+DURATION:P1D
+SUMMARY:Бесконечные праздники — Viruse Project
+DESCRIPTION:In a Holidays
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Viruse Project
+X-KIND:fact
+X-TITLE-KEY:бесконечные праздники
+END:VEVENT
+BEGIN:VEVENT
+UID:d2991ae34a3f785a@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261204
+DURATION:P1D
+SUMMARY:Ван-Пис e43 — AniLiberty
+DESCRIPTION:One Piece\; ожидаемая дата (анонс)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AniLiberty
+X-KIND:expected
+X-TITLE-KEY:ван пис
+END:VEVENT
+BEGIN:VEVENT
+UID:d56d04c63aa7b0e0@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261204
+DURATION:P1D
+SUMMARY:Во всеоружии: Сила артефактов e10 — AniL
+ iberty
+DESCRIPTION:Tempal: Item no Chikara
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AniLiberty
+X-KIND:fact
+X-TITLE-KEY:во всеоружии сила артефактов
+END:VEVENT
+BEGIN:VEVENT
+UID:258d8db989511634@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261204
+DURATION:P1D
+SUMMARY:Небеса у берегов Красной реки e22 — AniL
+ iberty
+DESCRIPTION:Sora wa Akai Kawa no Hotori\; ожидаемая дата (ан
+ онс)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AniLiberty
+X-KIND:expected
+X-TITLE-KEY:небеса у берегов красной реки
+END:VEVENT
+BEGIN:VEVENT
+UID:79675791fb18fe22@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261204
+DURATION:P1D
+SUMMARY:О моём перерождении в меч 2 e10 — AniLiberty
+DESCRIPTION:Tensei Shitara Ken Deshita 2nd Season
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AniLiberty
+X-KIND:fact
+X-TITLE-KEY:о моем перерождении в меч 2
+END:VEVENT
+BEGIN:VEVENT
+UID:ea3933344d1e40b1@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261204
+DURATION:P1D
+SUMMARY:О моём перерождении в меч 2 e11 — AniLiberty
+DESCRIPTION:Tensei Shitara Ken Deshita 2nd Season\; ожидаемая да
+ та (анонс)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AniLiberty
+X-KIND:expected
+X-TITLE-KEY:о моем перерождении в меч 2
+END:VEVENT
+BEGIN:VEVENT
+UID:0677826d1df6d94d@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261204
+DURATION:P1D
+SUMMARY:Хантер х Хантер e11 — AniLiberty
+DESCRIPTION:Hunter x Hunter (2011)
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AniLiberty
+X-KIND:fact
+X-TITLE-KEY:хантер х хантер
+END:VEVENT
+BEGIN:VEVENT
+UID:cce1b8ec3166d5d0@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261204
+DURATION:P1D
+SUMMARY:Герб демонов e06 — AnimeVost
+DESCRIPTION:Demons Crest
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:fact
+X-TITLE-KEY:герб демонов
+END:VEVENT
+BEGIN:VEVENT
+UID:cca9c22e1ea81fd7@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261204
+DURATION:P1D
+SUMMARY:Издалека e09 — AnimeVost
+DESCRIPTION:Kanata kara
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:fact
+X-TITLE-KEY:издалека
+END:VEVENT
+BEGIN:VEVENT
+UID:f77ab042252cad05@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261204
+DURATION:P1D
+SUMMARY:Монолог фармацевта s03e10 — AnimeVost
+DESCRIPTION:Kusuriya no Hitorigoto 3rd Season
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:fact
+X-TITLE-KEY:монолог фармацевта
+END:VEVENT
+BEGIN:VEVENT
+UID:1a69684d519dd88f@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261204
+DURATION:P1D
+SUMMARY:Невероятное приключение ДжоДжо: Гон
+ ка «Стальной шар» e12 — AnimeVost
+DESCRIPTION:Steel Ball Run: JoJo no Kimyou na Bouken
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:fact
+X-TITLE-KEY:невероятное приключение джоджо го
+ нка стальной шар
+END:VEVENT
+BEGIN:VEVENT
+UID:f7cac5a5f5503fa7@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261204
+DURATION:P1D
+SUMMARY:Некий Айтем тёмной стороны e09 — AnimeVost
+DESCRIPTION:Toaru Anbu no Item
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:fact
+X-TITLE-KEY:некий айтем темной стороны
+END:VEVENT
+BEGIN:VEVENT
+UID:e68cb4691409d755@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261204
+DURATION:P1D
+SUMMARY:Свадьба светлячков e09 — AnimeVost
+DESCRIPTION:Hotaru no Yomeiri
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:fact
+X-TITLE-KEY:свадьба светлячков
+END:VEVENT
+BEGIN:VEVENT
+UID:58cb62431117a34f@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261204
+DURATION:P1D
+SUMMARY:Титосэ внутри бутылки рамунэ e21 — Anime
+ Vost
+DESCRIPTION:Chitose-kun wa Ramune Bin no Naka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:fact
+X-TITLE-KEY:титосэ внутри бутылки рамунэ
+END:VEVENT
+BEGIN:VEVENT
+UID:31c86a16aa176113@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261204
+DURATION:P1D
+SUMMARY:Токийские мстители: Битва трёх небож
+ ителей e10 — AnimeVost
+DESCRIPTION:Tokyo Revengers: Santen Sensou-hen\; ожидаемая дат
+ а (анонс)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:expected
+X-TITLE-KEY:токийские мстители битва трех неб
+ ожителей
+END:VEVENT
+BEGIN:VEVENT
+UID:c47c31696b55f958@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261204
+DURATION:P1D
+SUMMARY:Тёмный демон: Водопад Кэгон в Никко e1
+ 0 — AnimeVost
+DESCRIPTION:Tougen Anki: Nikko Kegon no Taki-hen
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:fact
+X-TITLE-KEY:темный демон водопад кэгон в никко
+END:VEVENT
+BEGIN:VEVENT
+UID:007f5313be07b7d8@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261204
+DURATION:P1D
+SUMMARY:Бегущий по лезвию 2099 s01e03 — LostFilm
+DESCRIPTION:Blade Runner 2099
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:LostFilm
+X-KIND:fact
+X-TITLE-KEY:бегущий по лезвию 2099
+END:VEVENT
+BEGIN:VEVENT
+UID:2977c2802880fa69@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261204
+DURATION:P1D
+SUMMARY:Плохая обезьяна s02e01 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:плохая обезьяна
+END:VEVENT
+BEGIN:VEVENT
+UID:33f9818da971759e@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261204
+DURATION:P1D
+SUMMARY:Мой рождественский герой — Viruse Project
+DESCRIPTION:My Christmas Hero
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Viruse Project
+X-KIND:fact
+X-TITLE-KEY:мой рождественский герой
+END:VEVENT
+BEGIN:VEVENT
+UID:c3bf7e8ea71605a9@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261205
+DURATION:P1D
+SUMMARY:Ледяная стена 2 e10 — AniLiberty
+DESCRIPTION:Koori no Jouheki 2nd Season\; ожидаемая дата (ан
+ онс)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AniLiberty
+X-KIND:expected
+X-TITLE-KEY:ледяная стена 2
+END:VEVENT
+BEGIN:VEVENT
+UID:1791308447a4bc5f@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261205
+DURATION:P1D
+SUMMARY:Магия вернувшегося должна быть особ
+ енной 2 e09 — AniLiberty
+DESCRIPTION:Kikansha no Mahou wa Tokubetsu desu 2nd Season\; ожидаем
+ ая дата (анонс)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AniLiberty
+X-KIND:expected
+X-TITLE-KEY:магия вернувшегося должна быть ос
+ обенной 2
+END:VEVENT
+BEGIN:VEVENT
+UID:16ea4895205eafb2@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261205
+DURATION:P1D
+SUMMARY:Пожалуйста\, простите моих младших б
+ ратьев e22 — AniLiberty
+DESCRIPTION:Uchi no Otouto-domo ga Sumimasen\; ожидаемая дата 
+ (анонс)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AniLiberty
+X-KIND:expected
+X-TITLE-KEY:пожалуйста простите моих младших 
+ братьев
+END:VEVENT
+BEGIN:VEVENT
+UID:67c0539844d948fe@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261205
+DURATION:P1D
+SUMMARY:Свадьба светлячков e09 — AniLiberty
+DESCRIPTION:Hotaru no Yomeiri\; ожидаемая дата (анонс)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AniLiberty
+X-KIND:expected
+X-TITLE-KEY:свадьба светлячков
+END:VEVENT
+BEGIN:VEVENT
+UID:415d8f0d31031c87@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261205
+DURATION:P1D
+SUMMARY:Военная хроника Ромелии e10 — AnimeVost
+DESCRIPTION:Romelia Senki\; ожидаемая дата (анонс)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:expected
+X-TITLE-KEY:военная хроника ромелии
+END:VEVENT
+BEGIN:VEVENT
+UID:1221aa69860f5f48@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261205
+DURATION:P1D
+SUMMARY:Магический исследователь e11 — AnimeVost
+DESCRIPTION:Magical★Explorer\; ожидаемая дата (анонс)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:expected
+X-TITLE-KEY:магический исследователь
+END:VEVENT
+BEGIN:VEVENT
+UID:ea923f697d673b36@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261205
+DURATION:P1D
+SUMMARY:Маска вермильона e09 — AnimeVost
+DESCRIPTION:Shuiro no Kamen\; ожидаемая дата (анонс)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:expected
+X-TITLE-KEY:маска вермильона
+END:VEVENT
+BEGIN:VEVENT
+UID:0bba4bd4ce492183@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261205
+DURATION:P1D
+SUMMARY:Одолженная мной магия будет принуди
+ тельно изъята посредством возобновляем
+ ого кредита e10 — AnimeVost
+DESCRIPTION:Kashita Maryoku wa "Revo Barai" de Kyousei Choushuu\; ожид
+ аемая дата (анонс)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:expected
+X-TITLE-KEY:одолженная мной магия будет прину
+ дительно изъята посредством возобновля
+ емого кредита
+END:VEVENT
+BEGIN:VEVENT
+UID:2723639181509cdc@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261205
+DURATION:P1D
+SUMMARY:Переродившаяся великая святая скрыв
+ ает\, что она святая e11 — AnimeVost
+DESCRIPTION:Tensei shita Daiseijo wa\, Seijo de Aru Koto wo Hitakakusu\; о
+ жидаемая дата (анонс)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:expected
+X-TITLE-KEY:переродившаяся великая святая скр
+ ывает что она святая
+END:VEVENT
+BEGIN:VEVENT
+UID:8fb7ff93d476bd08@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261205
+DURATION:P1D
+SUMMARY:Чёрный клевер s02e10 — AnimeVost
+DESCRIPTION:Black Clover 2nd Season\; ожидаемая дата (анон
+ с)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:expected
+X-TITLE-KEY:черный клевер
+END:VEVENT
+BEGIN:VEVENT
+UID:47fec94775c8a909@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261205
+DURATION:P1D
+SUMMARY:Шальной последний босс явился! s02e11 —
+  AnimeVost
+DESCRIPTION:Yasei no Last Boss ga Arawareta! 2nd Season\; ожидаема
+ я дата (анонс)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:expected
+X-TITLE-KEY:шальной последний босс явился
+END:VEVENT
+BEGIN:VEVENT
+UID:49daa36226b1c94d@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261205
+DURATION:P1D
+SUMMARY:Гордость и предубеждение s01e01 — Red Head 
+ Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:гордость и предубеждение
+END:VEVENT
+BEGIN:VEVENT
+UID:b8d25d7ca37639fa@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261205
+DURATION:P1D
+SUMMARY:Человек с мешком — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:человек с мешком
+END:VEVENT
+BEGIN:VEVENT
+UID:ba6aa12e54ba9057@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261206
+DURATION:P1D
+SUMMARY:Коллекционер ужасов e09 — AniLiberty
+DESCRIPTION:Kyoufu Collector\; ожидаемая дата (анонс)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AniLiberty
+X-KIND:expected
+X-TITLE-KEY:коллекционер ужасов
+END:VEVENT
+BEGIN:VEVENT
+UID:59aa0328bb8005e5@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261206
+DURATION:P1D
+SUMMARY:Магический исследователь e11 — AniLiberty
+DESCRIPTION:Magical★Explorer\; ожидаемая дата (анонс)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AniLiberty
+X-KIND:expected
+X-TITLE-KEY:магический исследователь
+END:VEVENT
+BEGIN:VEVENT
+UID:a1c05f3dcfce8596@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261206
+DURATION:P1D
+SUMMARY:Маска вермильона e09 — AniLiberty
+DESCRIPTION:Shuiro no Kamen\; ожидаемая дата (анонс)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AniLiberty
+X-KIND:expected
+X-TITLE-KEY:маска вермильона
+END:VEVENT
+BEGIN:VEVENT
+UID:3d2c8c7d1e9b16cb@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261206
+DURATION:P1D
+SUMMARY:Мобильный воин Гандам: Железнокровн
+ ые сироты e05 — AniLiberty
+DESCRIPTION:Kidou Senshi Gundam: Tekketsu no Orphans\; ожидаемая 
+ дата (анонс)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AniLiberty
+X-KIND:expected
+X-TITLE-KEY:мобильный воин гандам железнокров
+ ные сироты
+END:VEVENT
+BEGIN:VEVENT
+UID:e8d47d4c0ba5a74f@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261206
+DURATION:P1D
+SUMMARY:Одолженная мной магия будет принуди
+ тельно изъята посредством возобновляем
+ ого кредита e10 — AniLiberty
+DESCRIPTION:Kashita Maryoku wa "Revo Barai" de Kyousei Choushuu\; ожид
+ аемая дата (анонс)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AniLiberty
+X-KIND:expected
+X-TITLE-KEY:одолженная мной магия будет прину
+ дительно изъята посредством возобновля
+ емого кредита
+END:VEVENT
+BEGIN:VEVENT
+UID:8fcad65144cd1843@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261206
+DURATION:P1D
+SUMMARY:Хантер х Хантер e12 — AniLiberty
+DESCRIPTION:Hunter x Hunter (2011)\; ожидаемая дата (анон
+ с)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AniLiberty
+X-KIND:expected
+X-TITLE-KEY:хантер х хантер
+END:VEVENT
+BEGIN:VEVENT
+UID:e078a693258d8e5c@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261206
+DURATION:P1D
+SUMMARY:Аой Асито s02e10 — AnimeVost
+DESCRIPTION:Ao Ashi Season 2\; ожидаемая дата (анонс)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:expected
+X-TITLE-KEY:аой асито
+END:VEVENT
+BEGIN:VEVENT
+UID:509612e8880ee67a@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261206
+DURATION:P1D
+SUMMARY:Во всеоружии: Сила артефактов e11 — Anim
+ eVost
+DESCRIPTION:Tempal: Item no Chikara\; ожидаемая дата (анон
+ с)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:expected
+X-TITLE-KEY:во всеоружии сила артефактов
+END:VEVENT
+BEGIN:VEVENT
+UID:9cb5255453089ef5@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261206
+DURATION:P1D
+SUMMARY:Голубая шкатулка s02e09 — AnimeVost
+DESCRIPTION:Ao no Hako Season 2\; ожидаемая дата (анонс)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:expected
+X-TITLE-KEY:голубая шкатулка
+END:VEVENT
+BEGIN:VEVENT
+UID:d52c590b1aebe28a@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261206
+DURATION:P1D
+SUMMARY:Несмотря на то\, что я очень робкая бл
+ агородная девушка\, я приняла пари от сво
+ его хитрого жениха e10 — AnimeVost
+DESCRIPTION:Yowaki Max Reijou nanoni\, Ratsuwan Konyakusha-sama no Kake ni 
+ Notte Shimatta\; ожидаемая дата (анонс)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:expected
+X-TITLE-KEY:несмотря на то что я очень робкая б
+ лагородная девушка я приняла пари от сво
+ его хитрого жениха
+END:VEVENT
+BEGIN:VEVENT
+UID:f1620a036373e40e@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261206
+DURATION:P1D
+SUMMARY:Перерождение в аристократа со спосо
+ бностью анализа s03e11 — AnimeVost
+DESCRIPTION:Tensei Kizoku\, Kantei Skill de Nariagaru 3rd Season\; ожид
+ аемая дата (анонс)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:expected
+X-TITLE-KEY:перерождение в аристократа со спо
+ собностью анализа
+END:VEVENT
+BEGIN:VEVENT
+UID:39f1a8e4ba53ebc1@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261206
+DURATION:P1D
+SUMMARY:Прохождение параллельного мира вмес
+ те с богиней\, у которой нет последовател
+ ей: Слабейший маг среди одноклассников e0
+ 9 — AnimeVost
+DESCRIPTION:Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku\; ожи
+ даемая дата (анонс)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:expected
+X-TITLE-KEY:прохождение параллельного мира вм
+ есте с богиней у которой нет последовате
+ лей слабейший маг среди одноклассников
+END:VEVENT
+BEGIN:VEVENT
+UID:6ed3a5b92a409837@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261206
+DURATION:P1D
+SUMMARY:12 12 12 s01e05 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:12 12 12
+END:VEVENT
+BEGIN:VEVENT
+UID:df23e4e35b2d4d2a@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261206
+DURATION:P1D
+SUMMARY:Герб демонов s01e06 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:герб демонов
+END:VEVENT
+BEGIN:VEVENT
+UID:818e55f184f6039c@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261206
+DURATION:P1D
+SUMMARY:Гордость и предубеждение s01e02 — Red Head 
+ Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:гордость и предубеждение
+END:VEVENT
+BEGIN:VEVENT
+UID:238894512ad92c7c@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261206
+DURATION:P1D
+SUMMARY:Клиника 2026 s02e09 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:клиника 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:d1c94df665f2d108@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261206
+DURATION:P1D
+SUMMARY:Король Талсы s04e08 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:король талсы
+END:VEVENT
+BEGIN:VEVENT
+UID:d17d80f69bfaf251@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261206
+DURATION:P1D
+SUMMARY:Невероятные приключения ДжоДжо: Гон
+ ка «Стальной шар» s01e12 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:невероятные приключения джоджо го
+ нка стальной шар
+END:VEVENT
+BEGIN:VEVENT
+UID:63389fd7a0d5505c@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261206
+DURATION:P1D
+SUMMARY:Ноктюрн s01e07 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:ноктюрн
+END:VEVENT
+BEGIN:VEVENT
+UID:4440005526708242@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261206
+DURATION:P1D
+SUMMARY:Перси Джексон и Олимпийцы s03e05 — Red Head
+  Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:перси джексон и олимпийцы
+END:VEVENT
+BEGIN:VEVENT
+UID:541cb4c4ddf63534@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261207
+DURATION:P1D
+SUMMARY:Голубая шкатулка 2 e09 — AniLiberty
+DESCRIPTION:Ao no Hako 2nd Season\; ожидаемая дата (анонс
+ )
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AniLiberty
+X-KIND:expected
+X-TITLE-KEY:голубая шкатулка 2
+END:VEVENT
+BEGIN:VEVENT
+UID:a6f291a4ac7e66c2@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261207
+DURATION:P1D
+SUMMARY:Кошечка из Сакурасо — новая озвучка 
+ e18 — AniLiberty
+DESCRIPTION:Sakurasou no Pet na Kanojo\; ожидаемая дата (ан
+ онс)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AniLiberty
+X-KIND:expected
+X-TITLE-KEY:кошечка из сакурасо новая озвучка
+END:VEVENT
+BEGIN:VEVENT
+UID:8e40f85dbba0d1b0@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261207
+DURATION:P1D
+SUMMARY:Невероятные приключения ДжоДжо: Гон
+ ка «Стальной шар» e12 — AniLiberty
+DESCRIPTION:Steel Ball Run: JoJo no Kimyou na Bouken\; ожидаемая 
+ дата (анонс)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AniLiberty
+X-KIND:expected
+X-TITLE-KEY:невероятные приключения джоджо го
+ нка стальной шар
+END:VEVENT
+BEGIN:VEVENT
+UID:460c59271be67a50@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261207
+DURATION:P1D
+SUMMARY:Отель для нелюдей 2 e10 — AniLiberty
+DESCRIPTION:Hotel Inhumans 2nd Season\; ожидаемая дата (ано
+ нс)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AniLiberty
+X-KIND:expected
+X-TITLE-KEY:отель для нелюдей 2
+END:VEVENT
+BEGIN:VEVENT
+UID:a7f08a4ef3140836@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261207
+DURATION:P1D
+SUMMARY:Прохождение параллельного мира вмес
+ те с богиней\, у которой нет последовател
+ ей: Слабейший маг среди одноклассников e0
+ 9 — AniLiberty
+DESCRIPTION:Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku\; ожи
+ даемая дата (анонс)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AniLiberty
+X-KIND:expected
+X-TITLE-KEY:прохождение параллельного мира вм
+ есте с богиней у которой нет последовате
+ лей слабейший маг среди одноклассников
+END:VEVENT
+BEGIN:VEVENT
+UID:4209dddc0cc11553@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261207
+DURATION:P1D
+SUMMARY:Псайрен e07 — AniLiberty
+DESCRIPTION:Psyren\; ожидаемая дата (анонс)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AniLiberty
+X-KIND:expected
+X-TITLE-KEY:псайрен
+END:VEVENT
+BEGIN:VEVENT
+UID:9e301c17e226702c@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261207
+DURATION:P1D
+SUMMARY:Путь аса: Акт II 2. Часть 2 e09 — AniLiberty
+DESCRIPTION:Diamond no Ace: Act II Second Season Part 2\; ожидаема
+ я дата (анонс)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AniLiberty
+X-KIND:expected
+X-TITLE-KEY:путь аса акт ii 2 часть 2
+END:VEVENT
+BEGIN:VEVENT
+UID:b9e70994c9f1f887@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261207
+DURATION:P1D
+SUMMARY:Токийские мстители: Арка Трёх Небожи
+ телей e10 — AniLiberty
+DESCRIPTION:Tokyo Revengers: Santen Sensou-hen\; ожидаемая дат
+ а (анонс)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AniLiberty
+X-KIND:expected
+X-TITLE-KEY:токийские мстители арка трех небо
+ жителей
+END:VEVENT
+BEGIN:VEVENT
+UID:af908adad23730f3@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261207
+DURATION:P1D
+SUMMARY:Шальной последний босс явился! 2 e11 — 
+ AniLiberty
+DESCRIPTION:Yasei no Last Boss ga Arawareta! 2nd Season\; ожидаема
+ я дата (анонс)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AniLiberty
+X-KIND:expected
+X-TITLE-KEY:шальной последний босс явился 2
+END:VEVENT
+BEGIN:VEVENT
+UID:5cbd0285dc324867@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261207
+DURATION:P1D
+SUMMARY:Я очнулся будучи пилотом сильнейшег
+ о космического корабля\, а потому решил с
+ тать межгалактическим наёмником e10 — AniLi
+ berty
+DESCRIPTION:Mezametara Saikyou Soubi to Uchuusenmochi Datta node\, Ikkodate
+  Mezashite Youhei toshite Jiyuu ni Ikitai\; ожидаемая дата (
+ анонс)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AniLiberty
+X-KIND:expected
+X-TITLE-KEY:я очнулся будучи пилотом сильнейш
+ его космического корабля а потому решил 
+ стать межгалактическим наемником
+END:VEVENT
+BEGIN:VEVENT
+UID:7054b577aa016195@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261207
+DURATION:P1D
+SUMMARY:Псайрен e07 — AnimeVost
+DESCRIPTION:Psyren\; ожидаемая дата (анонс)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:expected
+X-TITLE-KEY:псайрен
+END:VEVENT
+BEGIN:VEVENT
+UID:c0c47c1b5c1dea2d@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261207
+DURATION:P1D
+SUMMARY:Я ведьма\, которую возлюбленный попр
+ осил создать любовное зелье e10 — AnimeVost
+DESCRIPTION:Doumo\, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.\; 
+ ожидаемая дата (анонс)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:expected
+X-TITLE-KEY:я ведьма которую возлюбленный поп
+ росил создать любовное зелье
+END:VEVENT
+BEGIN:VEVENT
+UID:17c1a7c05102ff7a@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261207
+DURATION:P1D
+SUMMARY:Я перевоплотился в гоблина\, вопросы 
+ есть? e10 — AnimeVost
+DESCRIPTION:Tensei Goblin dakedo Shitsumon Aru?\; ожидаемая дат
+ а (анонс)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:expected
+X-TITLE-KEY:я перевоплотился в гоблина вопрос
+ ы есть
+END:VEVENT
+BEGIN:VEVENT
+UID:3e8720992e441438@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261207
+DURATION:P1D
+SUMMARY:Бегущий по лезвию 2099 s01e04 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:бегущий по лезвию 2099
+END:VEVENT
+BEGIN:VEVENT
+UID:8eeabfa807db9b33@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261207
+DURATION:P1D
+SUMMARY:Свадьба светлячков s01e09 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:свадьба светлячков
+END:VEVENT
+BEGIN:VEVENT
+UID:0c602e34eef7ecde@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261207
+DURATION:P1D
+SUMMARY:Токийские мстители s04e10 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:токийские мстители
+END:VEVENT
+BEGIN:VEVENT
+UID:f8b38b1d51486029@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261208
+DURATION:P1D
+SUMMARY:Аой Ашито 2 e10 — AniLiberty
+DESCRIPTION:Aoashi Season 2\; ожидаемая дата (анонс)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AniLiberty
+X-KIND:expected
+X-TITLE-KEY:аой ашито 2
+END:VEVENT
+BEGIN:VEVENT
+UID:6399bad5e4f54eb6@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261208
+DURATION:P1D
+SUMMARY:Герб демонов e06 — AniLiberty
+DESCRIPTION:Demons' Crest\; ожидаемая дата (анонс)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AniLiberty
+X-KIND:expected
+X-TITLE-KEY:герб демонов
+END:VEVENT
+BEGIN:VEVENT
+UID:d1e394a736ef91ed@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261208
+DURATION:P1D
+SUMMARY:Некий ITEM тёмной стороны e09 — AniLiberty
+DESCRIPTION:Toaru Anbu no Item\; ожидаемая дата (анонс)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AniLiberty
+X-KIND:expected
+X-TITLE-KEY:некий item темной стороны
+END:VEVENT
+BEGIN:VEVENT
+UID:6780437b15dc053d@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261208
+DURATION:P1D
+SUMMARY:Семь рыцарей королевства Марронье e10
+  — AniLiberty
+DESCRIPTION:Marronnier Oukoku no Shichinin no Kishi\; ожидаемая д
+ ата (анонс)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AniLiberty
+X-KIND:expected
+X-TITLE-KEY:семь рыцарей королевства марронье
+END:VEVENT
+BEGIN:VEVENT
+UID:be1112105d8d9cc9@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261208
+DURATION:P1D
+SUMMARY:Изгнанный читер-чародей наслаждаетс
+ я беззаботной второй жизнью e10 — AnimeVost
+DESCRIPTION:The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life\
+ ; ожидаемая дата (анонс)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:expected
+X-TITLE-KEY:изгнанный читер чародей наслаждае
+ тся беззаботной второй жизнью
+END:VEVENT
+BEGIN:VEVENT
+UID:5c5853262853db3f@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261208
+DURATION:P1D
+SUMMARY:Военная хроника Ромелии s01e10 — Red Head So
+ und
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:военная хроника ромелии
+END:VEVENT
+BEGIN:VEVENT
+UID:c9aad3f5b7a72bc3@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261208
+DURATION:P1D
+SUMMARY:Гордость и предубеждение s01e03 — Red Head 
+ Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:гордость и предубеждение
+END:VEVENT
+BEGIN:VEVENT
+UID:24ed78946315113c@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261208
+DURATION:P1D
+SUMMARY:Дорогуша s02e06 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:дорогуша
+END:VEVENT
+BEGIN:VEVENT
+UID:6a898dbbc93c86e7@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261208
+DURATION:P1D
+SUMMARY:Институт s02e05 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:институт
+END:VEVENT
+BEGIN:VEVENT
+UID:050cda11f50be925@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261208
+DURATION:P1D
+SUMMARY:Перси Джексон и Олимпийцы s03e06 — Red Head
+  Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:перси джексон и олимпийцы
+END:VEVENT
+BEGIN:VEVENT
+UID:3b6d4d8aa7448a0c@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261209
+DURATION:P1D
+SUMMARY:Во всеоружии: Сила артефактов e11 — AniL
+ iberty
+DESCRIPTION:Tempal: Item no Chikara\; ожидаемая дата (анон
+ с)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AniLiberty
+X-KIND:expected
+X-TITLE-KEY:во всеоружии сила артефактов
+END:VEVENT
+BEGIN:VEVENT
+UID:669730932e1ae380@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261209
+DURATION:P1D
+SUMMARY:Военная хроника Ромелии e10 — AniLiberty
+DESCRIPTION:Romelia Senki\; ожидаемая дата (анонс)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AniLiberty
+X-KIND:expected
+X-TITLE-KEY:военная хроника ромелии
+END:VEVENT
+BEGIN:VEVENT
+UID:313f0515f74ba834@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261209
+DURATION:P1D
+SUMMARY:Операция: Семейка Ёдзакура 2. Часть 2 e
+ 09 — AniLiberty
+DESCRIPTION:Yozakura-san Chi no Daisakusen 2nd Season Part 2\; ожидае
+ мая дата (анонс)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AniLiberty
+X-KIND:expected
+X-TITLE-KEY:операция семейка едзакура 2 часть 2
+END:VEVENT
+BEGIN:VEVENT
+UID:636067fe85b3bb33@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261209
+DURATION:P1D
+SUMMARY:Ранма 1/2 (2024) 3 e10 — AniLiberty
+DESCRIPTION:Ranma ½ (2024) 3rd Season\; ожидаемая дата (ан
+ онс)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AniLiberty
+X-KIND:expected
+X-TITLE-KEY:ранма 1 2 2024 3
+END:VEVENT
+BEGIN:VEVENT
+UID:cfa8567413bfba49@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261209
+DURATION:P1D
+SUMMARY:Фантазии Речных заводей e10 — AniLiberty
+DESCRIPTION:Gensou Suikoden\; ожидаемая дата (анонс)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AniLiberty
+X-KIND:expected
+X-TITLE-KEY:фантазии речных заводей
+END:VEVENT
+BEGIN:VEVENT
+UID:9ef1c3ff678a92f3@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261209
+DURATION:P1D
+SUMMARY:Я перевоплотился в гоблина\, вопросы 
+ есть? e10 — AniLiberty
+DESCRIPTION:Tensei Goblin dakedo Shitsumon Aru?\; ожидаемая дат
+ а (анонс)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AniLiberty
+X-KIND:expected
+X-TITLE-KEY:я перевоплотился в гоблина вопрос
+ ы есть
+END:VEVENT
+BEGIN:VEVENT
+UID:08652d8f91feb5b1@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261209
+DURATION:P1D
+SUMMARY:Магия вернувшегося должна быть особ
+ енной s02e10 — AnimeVost
+DESCRIPTION:Kikansha no Mahou wa Tokubetsu desu 2nd Season\; ожидаем
+ ая дата (анонс)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:expected
+X-TITLE-KEY:магия вернувшегося должна быть ос
+ обенной
+END:VEVENT
+BEGIN:VEVENT
+UID:a9b92e66bc84a83e@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261209
+DURATION:P1D
+SUMMARY:Сасаки и Пи s02e10 — AnimeVost
+DESCRIPTION:Sasaki to Pii-chan Season 2\; ожидаемая дата (ан
+ онс)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:expected
+X-TITLE-KEY:сасаки и пи
+END:VEVENT
+BEGIN:VEVENT
+UID:cbfd5131538b8675@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261209
+DURATION:P1D
+SUMMARY:Сильнейшая ведьма в мире стартовала 
+ e10 — AnimeVost
+DESCRIPTION:Sekai Saikyou no Majo\, Hajimemashita\; ожидаемая да
+ та (анонс)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:expected
+X-TITLE-KEY:сильнейшая ведьма в мире стартова
+ ла
+END:VEVENT
+BEGIN:VEVENT
+UID:e3fb62a4b8a928d7@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261209
+DURATION:P1D
+SUMMARY:Бегущий по лезвию 2099 s01e05 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:бегущий по лезвию 2099
+END:VEVENT
+BEGIN:VEVENT
+UID:02145d294fd2daa9@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261210
+DURATION:P1D
+SUMMARY:Издалека e10 — AniLiberty
+DESCRIPTION:Kanata kara\; ожидаемая дата (анонс)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AniLiberty
+X-KIND:expected
+X-TITLE-KEY:издалека
+END:VEVENT
+BEGIN:VEVENT
+UID:569f6d25253a7527@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261210
+DURATION:P1D
+SUMMARY:Волшебник ледяного клинка правит ми
+ ром s02e10 — AnimeVost
+DESCRIPTION:Hyouken no Majutsushi ga Sekai wo Suberu II\; ожидаема
+ я дата (анонс)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:expected
+X-TITLE-KEY:волшебник ледяного клинка правит 
+ миром
+END:VEVENT
+BEGIN:VEVENT
+UID:9d7a34ea5c97ce38@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261210
+DURATION:P1D
+SUMMARY:Изгнанный реинкарнированный тяжёлы
+ й рыцарь не имеет себе равных в знаниях и
+ гры e24 — AnimeVost
+DESCRIPTION:Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru\;
+  ожидаемая дата (анонс)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:expected
+X-TITLE-KEY:изгнанный реинкарнированный тяже
+ лый рыцарь не имеет себе равных в знания
+ х игры
+END:VEVENT
+BEGIN:VEVENT
+UID:102f551dcb2e4143@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261210
+DURATION:P1D
+SUMMARY:Гордость и предубеждение s01e04 — Red Head 
+ Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:гордость и предубеждение
+END:VEVENT
+BEGIN:VEVENT
+UID:b75f6f3da0e92b0a@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261210
+DURATION:P1D
+SUMMARY:Убийства в одном здании s06e01 — Red Head Sou
+ nd
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:убийства в одном здании
+END:VEVENT
+BEGIN:VEVENT
+UID:d673db105b36ee48@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261211
+DURATION:P1D
+SUMMARY:Монолог фармацевта s03e11 — AnimeVost
+DESCRIPTION:Kusuriya no Hitorigoto 3rd Season\; ожидаемая дата
+  (анонс)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:expected
+X-TITLE-KEY:монолог фармацевта
+END:VEVENT
+BEGIN:VEVENT
+UID:09529a9a77aa1089@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261211
+DURATION:P1D
+SUMMARY:Некий Айтем тёмной стороны e10 — AnimeVost
+DESCRIPTION:Toaru Anbu no Item\; ожидаемая дата (анонс)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:expected
+X-TITLE-KEY:некий айтем темной стороны
+END:VEVENT
+BEGIN:VEVENT
+UID:4a1cb67586855d34@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261211
+DURATION:P1D
+SUMMARY:Свадьба светлячков e10 — AnimeVost
+DESCRIPTION:Hotaru no Yomeiri\; ожидаемая дата (анонс)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:expected
+X-TITLE-KEY:свадьба светлячков
+END:VEVENT
+BEGIN:VEVENT
+UID:40b67a81af6a25ca@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261211
+DURATION:P1D
+SUMMARY:Тёмный демон: Водопад Кэгон в Никко e1
+ 1 — AnimeVost
+DESCRIPTION:Tougen Anki: Nikko Kegon no Taki-hen\; ожидаемая да
+ та (анонс)
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-STUDIO:AnimeVost
+X-KIND:expected
+X-TITLE-KEY:темный демон водопад кэгон в никко
+END:VEVENT
+BEGIN:VEVENT
+UID:9d26b247b7c8187d@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261211
+DURATION:P1D
+SUMMARY:Бегущий по лезвию 2099 s01e06 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:бегущий по лезвию 2099
+END:VEVENT
+BEGIN:VEVENT
+UID:9c1e90fc93d435b4@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261211
+DURATION:P1D
+SUMMARY:Гордость и предубеждение s01e05 — Red Head 
+ Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:гордость и предубеждение
+END:VEVENT
+BEGIN:VEVENT
+UID:1ae7bcbfed0236dc@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261211
+DURATION:P1D
+SUMMARY:Король гольфа s02e07 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:король гольфа
+END:VEVENT
+BEGIN:VEVENT
+UID:a5ae6a71fba086e3@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261211
+DURATION:P1D
+SUMMARY:Красная река s01e23 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:красная река
+END:VEVENT
+BEGIN:VEVENT
+UID:0cf8d8c48327c14e@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261211
+DURATION:P1D
+SUMMARY:Плохая обезьяна s02e02 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:плохая обезьяна
+END:VEVENT
+BEGIN:VEVENT
+UID:9b5dd9d4016f70ed@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261211
+DURATION:P1D
+SUMMARY:Рассекая небосвод s01e21 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:рассекая небосвод
+END:VEVENT
+BEGIN:VEVENT
+UID:89275ddcffac8561@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261212
+DURATION:P1D
+SUMMARY:Гордость и предубеждение s01e06 — Red Head 
+ Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:гордость и предубеждение
+END:VEVENT
+BEGIN:VEVENT
+UID:72b4236c1d3085ea@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261212
+DURATION:P1D
+SUMMARY:Клара и солнце — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:клара и солнце
+END:VEVENT
+BEGIN:VEVENT
+UID:eec95caf9283d7f1@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261213
+DURATION:P1D
+SUMMARY:12 12 12 s01e06 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:12 12 12
+END:VEVENT
+BEGIN:VEVENT
+UID:d5b0527386a3d047@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261213
+DURATION:P1D
+SUMMARY:Бегущий по лезвию 2099 s01e07 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:бегущий по лезвию 2099
+END:VEVENT
+BEGIN:VEVENT
+UID:691cb714814e13d7@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261213
+DURATION:P1D
+SUMMARY:Герб демонов s01e07 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:герб демонов
+END:VEVENT
+BEGIN:VEVENT
+UID:deafe5e3f80bde74@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261213
+DURATION:P1D
+SUMMARY:Король Талсы s04e09 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:король талсы
+END:VEVENT
+BEGIN:VEVENT
+UID:bdf382f9741771ca@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261213
+DURATION:P1D
+SUMMARY:Ноктюрн s01e08 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:ноктюрн
+END:VEVENT
+BEGIN:VEVENT
+UID:9011c80c3575c81e@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261213
+DURATION:P1D
+SUMMARY:Перси Джексон и Олимпийцы s03e07 — Red Head
+  Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:перси джексон и олимпийцы
+END:VEVENT
+BEGIN:VEVENT
+UID:b71e6d97af28855b@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261213
+DURATION:P1D
+SUMMARY:Убийство Джонбенет Рэмси s01e01 — Red Head 
+ Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:убийство джонбенет рэмси
+END:VEVENT
+BEGIN:VEVENT
+UID:ec4e2adcc5e9b0aa@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261214
+DURATION:P1D
+SUMMARY:Свадьба светлячков s01e10 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:свадьба светлячков
+END:VEVENT
+BEGIN:VEVENT
+UID:9664bba8cf80762d@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261214
+DURATION:P1D
+SUMMARY:Токийские мстители s04e11 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:токийские мстители
+END:VEVENT
+BEGIN:VEVENT
+UID:429e614628b48f10@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261214
+DURATION:P1D
+SUMMARY:Убийство Джонбенет Рэмси s01e02 — Red Head 
+ Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:убийство джонбенет рэмси
+END:VEVENT
+BEGIN:VEVENT
+UID:2f6027b6c455030d@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261215
+DURATION:P1D
+SUMMARY:Бегущий по лезвию 2099 s01e08 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:бегущий по лезвию 2099
+END:VEVENT
+BEGIN:VEVENT
+UID:6b822b53726f817f@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261215
+DURATION:P1D
+SUMMARY:Военная хроника Ромелии s01e11 — Red Head So
+ und
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:военная хроника ромелии
+END:VEVENT
+BEGIN:VEVENT
+UID:ce43d080295ff2f5@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261215
+DURATION:P1D
+SUMMARY:Институт s02e06 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:институт
+END:VEVENT
+BEGIN:VEVENT
+UID:b31b9bb91c60ade0@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261215
+DURATION:P1D
+SUMMARY:Перси Джексон и Олимпийцы s03e08 — Red Head
+  Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:перси джексон и олимпийцы
+END:VEVENT
+BEGIN:VEVENT
+UID:d41a1577bd678fbe@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261215
+DURATION:P1D
+SUMMARY:Убийство Джонбенет Рэмси s01e03 — Red Head 
+ Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:убийство джонбенет рэмси
+END:VEVENT
+BEGIN:VEVENT
+UID:df2ba5e77264479c@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261216
+DURATION:P1D
+SUMMARY:Убийство Джонбенет Рэмси s01e04 — Red Head 
+ Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:убийство джонбенет рэмси
+END:VEVENT
+BEGIN:VEVENT
+UID:c2fa7907161530fb@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261217
+DURATION:P1D
+SUMMARY:Клиника 2026 s02e10 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:клиника 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:c29890d3a482075a@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261217
+DURATION:P1D
+SUMMARY:Убийства в одном здании s06e02 — Red Head Sou
+ nd
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:убийства в одном здании
+END:VEVENT
+BEGIN:VEVENT
+UID:7a7ed40983c4d2a6@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261218
+DURATION:P1D
+SUMMARY:Король гольфа s02e08 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:король гольфа
+END:VEVENT
+BEGIN:VEVENT
+UID:d2d97f993ba1f0ad@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261218
+DURATION:P1D
+SUMMARY:Красная река s01e24 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:красная река
+END:VEVENT
+BEGIN:VEVENT
+UID:699ebfc86afc6814@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261218
+DURATION:P1D
+SUMMARY:Плохая обезьяна s02e03 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:плохая обезьяна
+END:VEVENT
+BEGIN:VEVENT
+UID:8db096842ada3579@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261218
+DURATION:P1D
+SUMMARY:Рассекая небосвод s01e22 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:рассекая небосвод
+END:VEVENT
+BEGIN:VEVENT
+UID:f89ba7e609326f8f@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261218
+DURATION:P1D
+SUMMARY:Убийство Джонбенет Рэмси s01e05 — Red Head 
+ Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:убийство джонбенет рэмси
+END:VEVENT
+BEGIN:VEVENT
+UID:ad061d9a6a640dfe@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261219
+DURATION:P1D
+SUMMARY:Бэтмен: Падение рыцаря. Часть 2 – Рыц
+ арский поход — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:бэтмен падение рыцаря часть 2 рыца
+ рский поход
+END:VEVENT
+BEGIN:VEVENT
+UID:78cb2a3cca97bc7c@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261219
+DURATION:P1D
+SUMMARY:Третий лишний. Анимационный сериал s0
+ 1e01 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:третий лишний анимационный сериал
+END:VEVENT
+BEGIN:VEVENT
+UID:85966d981135b5fe@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261219
+DURATION:P1D
+SUMMARY:Убийство Джонбенет Рэмси s01e06 — Red Head 
+ Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:убийство джонбенет рэмси
+END:VEVENT
+BEGIN:VEVENT
+UID:9477e788d5c3c16c@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261220
+DURATION:P1D
+SUMMARY:12 12 12 s01e07 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:12 12 12
+END:VEVENT
+BEGIN:VEVENT
+UID:0ff728555d08876e@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261220
+DURATION:P1D
+SUMMARY:Герб демонов s01e08 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:герб демонов
+END:VEVENT
+BEGIN:VEVENT
+UID:3a8d978aca4d7137@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261220
+DURATION:P1D
+SUMMARY:Король Талсы s04e10 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:король талсы
+END:VEVENT
+BEGIN:VEVENT
+UID:c798bf4f86848b54@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261220
+DURATION:P1D
+SUMMARY:Король Фриско s01e01 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:король фриско
+END:VEVENT
+BEGIN:VEVENT
+UID:cbf66fb13b85171b@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261220
+DURATION:P1D
+SUMMARY:Ноктюрн s01e09 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:ноктюрн
+END:VEVENT
+BEGIN:VEVENT
+UID:e776060c964ac868@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261220
+DURATION:P1D
+SUMMARY:Третий лишний. Анимационный сериал s0
+ 1e02 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:третий лишний анимационный сериал
+END:VEVENT
+BEGIN:VEVENT
+UID:c1bd353a3ab19a0b@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261220
+DURATION:P1D
+SUMMARY:Убийство Джонбенет Рэмси s01e07 — Red Head 
+ Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:убийство джонбенет рэмси
+END:VEVENT
+BEGIN:VEVENT
+UID:8644c999705b0dbf@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261221
+DURATION:P1D
+SUMMARY:Король Фриско s01e02 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:король фриско
+END:VEVENT
+BEGIN:VEVENT
+UID:4b764964ff90e364@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261221
+DURATION:P1D
+SUMMARY:Рэй Ганн — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:рэй ганн
+END:VEVENT
+BEGIN:VEVENT
+UID:02747ad63ca72cb5@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261221
+DURATION:P1D
+SUMMARY:Свадьба светлячков s01e11 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:свадьба светлячков
+END:VEVENT
+BEGIN:VEVENT
+UID:6a3433ecc5566e00@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261221
+DURATION:P1D
+SUMMARY:Токийские мстители s04e12 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:токийские мстители
+END:VEVENT
+BEGIN:VEVENT
+UID:1cf329f2d6666f22@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261221
+DURATION:P1D
+SUMMARY:Третий лишний. Анимационный сериал s0
+ 1e03 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:третий лишний анимационный сериал
+END:VEVENT
+BEGIN:VEVENT
+UID:bfbf2fe6fa2f2e20@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261221
+DURATION:P1D
+SUMMARY:Убийство Джонбенет Рэмси s01e08 — Red Head 
+ Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:убийство джонбенет рэмси
+END:VEVENT
+BEGIN:VEVENT
+UID:28e87d607abc1188@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261222
+DURATION:P1D
+SUMMARY:Военная хроника Ромелии s01e12 — Red Head So
+ und
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:военная хроника ромелии
+END:VEVENT
+BEGIN:VEVENT
+UID:296f92dd928b235d@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261222
+DURATION:P1D
+SUMMARY:Институт s02e07 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:институт
+END:VEVENT
+BEGIN:VEVENT
+UID:7aecb504d456caba@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261222
+DURATION:P1D
+SUMMARY:Третий лишний. Анимационный сериал s0
+ 1e04 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:третий лишний анимационный сериал
+END:VEVENT
+BEGIN:VEVENT
+UID:32a26828a6bb15d4@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261223
+DURATION:P1D
+SUMMARY:Третий лишний. Анимационный сериал s0
+ 1e05 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:третий лишний анимационный сериал
+END:VEVENT
+BEGIN:VEVENT
+UID:56c831172ddd065c@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261224
+DURATION:P1D
+SUMMARY:Третий лишний. Анимационный сериал s0
+ 1e06 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:третий лишний анимационный сериал
+END:VEVENT
+BEGIN:VEVENT
+UID:8af87c1f07ba7207@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261224
+DURATION:P1D
+SUMMARY:Убийства в одном здании s06e03 — Red Head Sou
+ nd
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:убийства в одном здании
+END:VEVENT
+BEGIN:VEVENT
+UID:7ce950df5af15049@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261225
+DURATION:P1D
+SUMMARY:Король гольфа s02e09 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:король гольфа
+END:VEVENT
+BEGIN:VEVENT
+UID:3333f66c37da82d3@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261225
+DURATION:P1D
+SUMMARY:Плохая обезьяна s02e04 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:плохая обезьяна
+END:VEVENT
+BEGIN:VEVENT
+UID:1edf48c61e678e71@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261225
+DURATION:P1D
+SUMMARY:Рассекая небосвод s01e23 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:рассекая небосвод
+END:VEVENT
+BEGIN:VEVENT
+UID:d9aaf8cf29ded7b2@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261225
+DURATION:P1D
+SUMMARY:Третий лишний. Анимационный сериал s0
+ 1e07 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:третий лишний анимационный сериал
+END:VEVENT
+BEGIN:VEVENT
+UID:1a9e143a10647424@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261226
+DURATION:P1D
+SUMMARY:Третий лишний. Анимационный сериал s0
+ 1e08 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:третий лишний анимационный сериал
+END:VEVENT
+BEGIN:VEVENT
+UID:1ee084cb1fae05e0@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261226
+DURATION:P1D
+SUMMARY:Эмили в Париже s06e01 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:эмили в париже
+END:VEVENT
+BEGIN:VEVENT
+UID:766bbd992bfb5477@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261227
+DURATION:P1D
+SUMMARY:12 12 12 s01e08 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:12 12 12
+END:VEVENT
+BEGIN:VEVENT
+UID:6f3b24018a741bf9@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261227
+DURATION:P1D
+SUMMARY:Герб демонов s01e09 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:герб демонов
+END:VEVENT
+BEGIN:VEVENT
+UID:2b29d1b344a6ff4b@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261227
+DURATION:P1D
+SUMMARY:Король Фриско s01e03 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:король фриско
+END:VEVENT
+BEGIN:VEVENT
+UID:fed051d01aed11c2@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261227
+DURATION:P1D
+SUMMARY:Ноктюрн s01e10 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:ноктюрн
+END:VEVENT
+BEGIN:VEVENT
+UID:27e935e4f8e6aad1@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261227
+DURATION:P1D
+SUMMARY:Эмили в Париже s06e02 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:эмили в париже
+END:VEVENT
+BEGIN:VEVENT
+UID:3377fc6ec3a7a405@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261228
+DURATION:P1D
+SUMMARY:Новые похождения Клиффа Бута — Red Head 
+ Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:новые похождения клиффа бута
+END:VEVENT
+BEGIN:VEVENT
+UID:dfdf6032b857491a@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261228
+DURATION:P1D
+SUMMARY:Свадьба светлячков s01e12 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:свадьба светлячков
+END:VEVENT
+BEGIN:VEVENT
+UID:faf33c0338341a6b@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261228
+DURATION:P1D
+SUMMARY:Токийские мстители s04e13 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:токийские мстители
+END:VEVENT
+BEGIN:VEVENT
+UID:ed8f477a3e3f27ca@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261228
+DURATION:P1D
+SUMMARY:Эмили в Париже s06e03 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:эмили в париже
+END:VEVENT
+BEGIN:VEVENT
+UID:10ca61acd678d5c1@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261229
+DURATION:P1D
+SUMMARY:Институт s02e08 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:институт
+END:VEVENT
+BEGIN:VEVENT
+UID:9729fef28b725159@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261229
+DURATION:P1D
+SUMMARY:Эмили в Париже s06e04 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:эмили в париже
+END:VEVENT
+BEGIN:VEVENT
+UID:f1ce9c7d84bae1d5@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261230
+DURATION:P1D
+SUMMARY:Эмили в Париже s06e05 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:эмили в париже
+END:VEVENT
+BEGIN:VEVENT
+UID:274d0ce26296d918@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261231
+DURATION:P1D
+SUMMARY:Убийства в одном здании s06e04 — Red Head Sou
+ nd
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:убийства в одном здании
+END:VEVENT
+BEGIN:VEVENT
+UID:08307257ba335474@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20261231
+DURATION:P1D
+SUMMARY:Эмили в Париже s06e06 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:эмили в париже
+END:VEVENT
+BEGIN:VEVENT
+UID:1856a9df95e47491@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20270103
+DURATION:P1D
+SUMMARY:Герб демонов s01e10 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:герб демонов
+END:VEVENT
+BEGIN:VEVENT
+UID:8aed70877b3da9d4@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20270103
+DURATION:P1D
+SUMMARY:Король гольфа s02e10 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:король гольфа
+END:VEVENT
+BEGIN:VEVENT
+UID:ee62edbb355a1440@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20270103
+DURATION:P1D
+SUMMARY:Плохая обезьяна s02e05 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:плохая обезьяна
+END:VEVENT
+BEGIN:VEVENT
+UID:91ab6de5e5933881@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20270103
+DURATION:P1D
+SUMMARY:Рассекая небосвод s01e24 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:рассекая небосвод
+END:VEVENT
+BEGIN:VEVENT
+UID:f95100e5a47eff36@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20270103
+DURATION:P1D
+SUMMARY:Эмили в Париже s06e07 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:эмили в париже
+END:VEVENT
+BEGIN:VEVENT
+UID:0fbddc29cbe752a4@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20270104
+DURATION:P1D
+SUMMARY:Король Фриско s01e04 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:король фриско
+END:VEVENT
+BEGIN:VEVENT
+UID:9d5278e46224371f@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20270104
+DURATION:P1D
+SUMMARY:Эмили в Париже s06e08 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:эмили в париже
+END:VEVENT
+BEGIN:VEVENT
+UID:d8f5dba16d7fa79d@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20270105
+DURATION:P1D
+SUMMARY:Эмили в Париже s06e09 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:эмили в париже
+END:VEVENT
+BEGIN:VEVENT
+UID:684cabf11b5a5750@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20270106
+DURATION:P1D
+SUMMARY:Эмили в Париже s06e10 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:эмили в париже
+END:VEVENT
+BEGIN:VEVENT
+UID:e44bcc5536e2e1b5@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20270107
+DURATION:P1D
+SUMMARY:Убийства в одном здании s06e05 — Red Head Sou
+ nd
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:убийства в одном здании
+END:VEVENT
+BEGIN:VEVENT
+UID:e1efe5aa6063a7aa@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20270108
+DURATION:P1D
+SUMMARY:Плохая обезьяна s02e06 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:плохая обезьяна
+END:VEVENT
+BEGIN:VEVENT
+UID:916acb47558144a3@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20270108
+DURATION:P1D
+SUMMARY:Рассекая небосвод s01e25 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:рассекая небосвод
+END:VEVENT
+BEGIN:VEVENT
+UID:7a75ca8bb87c4b6a@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20270110
+DURATION:P1D
+SUMMARY:Герб демонов s01e11 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:герб демонов
+END:VEVENT
+BEGIN:VEVENT
+UID:327fd76c14a942b4@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20270110
+DURATION:P1D
+SUMMARY:Король Фриско s01e05 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:король фриско
+END:VEVENT
+BEGIN:VEVENT
+UID:19eb16ae4d735587@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20270114
+DURATION:P1D
+SUMMARY:Убийства в одном здании s06e06 — Red Head Sou
+ nd
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:убийства в одном здании
+END:VEVENT
+BEGIN:VEVENT
+UID:4b78e3ec1a8e927f@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20270115
+DURATION:P1D
+SUMMARY:Плохая обезьяна s02e07 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:плохая обезьяна
+END:VEVENT
+BEGIN:VEVENT
+UID:ad6769cfe96a2803@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20270115
+DURATION:P1D
+SUMMARY:Рассекая небосвод s01e26 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:рассекая небосвод
+END:VEVENT
+BEGIN:VEVENT
+UID:8f0d5bd9f2a892c8@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20270117
+DURATION:P1D
+SUMMARY:Герб демонов s01e12 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:герб демонов
+END:VEVENT
+BEGIN:VEVENT
+UID:9fabdb9babcd7c8f@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20270117
+DURATION:P1D
+SUMMARY:Король Фриско s01e06 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:король фриско
+END:VEVENT
+BEGIN:VEVENT
+UID:efff09760addf4e1@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20270121
+DURATION:P1D
+SUMMARY:Убийства в одном здании s06e07 — Red Head Sou
+ nd
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:убийства в одном здании
+END:VEVENT
+BEGIN:VEVENT
+UID:9f2e464f18285eff@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20270122
+DURATION:P1D
+SUMMARY:Плохая обезьяна s02e08 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:плохая обезьяна
+END:VEVENT
+BEGIN:VEVENT
+UID:6dd7600245cf4370@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20270124
+DURATION:P1D
+SUMMARY:Король Фриско s01e07 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:король фриско
+END:VEVENT
+BEGIN:VEVENT
+UID:a8c5e4913952bf02@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20270128
+DURATION:P1D
+SUMMARY:Убийства в одном здании s06e08 — Red Head Sou
+ nd
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:убийства в одном здании
+END:VEVENT
+BEGIN:VEVENT
+UID:07282e72c49654b3@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20270129
+DURATION:P1D
+SUMMARY:Плохая обезьяна s02e09 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:плохая обезьяна
+END:VEVENT
+BEGIN:VEVENT
+UID:15e21608ac81cef6@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20270131
+DURATION:P1D
+SUMMARY:Король Фриско s01e08 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:король фриско
+END:VEVENT
+BEGIN:VEVENT
+UID:c70b9b89f722230b@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20270204
+DURATION:P1D
+SUMMARY:Убийства в одном здании s06e09 — Red Head Sou
+ nd
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:убийства в одном здании
+END:VEVENT
+BEGIN:VEVENT
+UID:8b421d1ba2c75898@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20270205
+DURATION:P1D
+SUMMARY:Плохая обезьяна s02e10 — Red Head Sound
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:плохая обезьяна
+END:VEVENT
+BEGIN:VEVENT
+UID:8d3e8adacd79523e@voice-calendar
+DTSTAMP:20261204T175428Z
+DTSTART;VALUE=DATE:20270211
+DURATION:P1D
+SUMMARY:Убийства в одном здании s06e10 — Red Head Sou
+ nd
+DESCRIPTION:
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-STUDIO:Red Head Sound
+X-KIND:fact
+X-TITLE-KEY:убийства в одном здании
+END:VEVENT
+END:VCALENDAR
