@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-05T12:26:52Z",
+  "generated_at": "2026-12-05T16:25:09Z",
   "rows": [
     {
       "date": "2026-11-28",
@@ -79,26 +79,6 @@
       "kind": "fact",
       "studio": "AnimeVost",
       "studio_key": "animevost",
-      "title": "Военная хроника Ромелии",
-      "title_key": "военная хроника ромелии",
-      "title_orig": "Romelia Senki",
-      "aliases": [
-        "Romelia Senki"
-      ],
-      "season": null,
-      "episode": 9,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt42727894",
-        "shikimori": 59787
-      }
-    },
-    {
-      "date": "2026-11-28",
-      "kind": "fact",
-      "studio": "AnimeVost",
-      "studio_key": "animevost",
       "title": "За гранью времени",
       "title_key": "за гранью времени",
       "title_orig": "Guangyin Zhi Wai",
@@ -159,26 +139,6 @@
       "kind": "fact",
       "studio": "AnimeVost",
       "studio_key": "animevost",
-      "title": "Переродившаяся великая святая скрывает, что она святая",
-      "title_key": "переродившаяся великая святая скрывает что она святая",
-      "title_orig": "Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu",
-      "aliases": [
-        "Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu"
-      ],
-      "season": null,
-      "episode": 10,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 14214094,
-        "imdb": "tt38939893",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-11-28",
-      "kind": "fact",
-      "studio": "AnimeVost",
-      "studio_key": "animevost",
       "title": "Ранма 1/2 (2024)",
       "title_key": "ранма 1 2 2024",
       "title_orig": "Ranma ½ (2024) 3rd Season",
@@ -190,26 +150,6 @@
       "type": "series",
       "ids": {
         "shikimori": 63801
-      }
-    },
-    {
-      "date": "2026-11-28",
-      "kind": "fact",
-      "studio": "AnimeVost",
-      "studio_key": "animevost",
-      "title": "Шальной последний босс явился!",
-      "title_key": "шальной последний босс явился",
-      "title_orig": "Yasei no Last Boss ga Arawareta! 2nd Season",
-      "aliases": [
-        "Yasei no Last Boss ga Arawareta! 2nd Season"
-      ],
-      "season": 2,
-      "episode": 10,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 13323555,
-        "imdb": "tt33258199",
-        "shikimori": null
       }
     },
     {
@@ -1147,26 +1087,6 @@
     {
       "date": "2026-11-29",
       "kind": "fact",
-      "studio": "Silver AniAge",
-      "studio_key": "silver aniage",
-      "title": "Коллекционер ужасов",
-      "title_key": "коллекционер ужасов",
-      "title_orig": null,
-      "aliases": [
-        "kollekcioner uzhasov"
-      ],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt48391033",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-11-29",
-      "kind": "fact",
       "studio": "Viruse Project",
       "studio_key": "viruse project",
       "title": "Глиноликий",
@@ -1900,46 +1820,6 @@
         "kinopoisk": 11733091,
         "imdb": "tt28182927",
         "shikimori": null
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "kind": "fact",
-      "studio": "Silver AniAge",
-      "studio_key": "silver aniage",
-      "title": "Волчица и пряности: Торговец встречает мудрую волчицу",
-      "title_key": "волчица и пряности торговец встречает мудрую волчицу",
-      "title_orig": null,
-      "aliases": [
-        "volchica i prjanosti torgovec vstrechaet mudruju volchicu"
-      ],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": 6046174,
-        "imdb": "tt28534254",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "kind": "fact",
-      "studio": "Silver AniAge",
-      "studio_key": "silver aniage",
-      "title": "Ночь дурака",
-      "title_key": "ночь дурака",
-      "title_orig": null,
-      "aliases": [
-        "noch duraka"
-      ],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": 15398783,
-        "imdb": "tt43613803",
-        "shikimori": 64459
       }
     },
     {
@@ -4634,6 +4514,26 @@
     {
       "date": "2026-12-05",
       "kind": "fact",
+      "studio": "AniBaza",
+      "studio_key": "anibaza",
+      "title": "Синяя дорога",
+      "title_key": "синяя дорога",
+      "title_orig": "The Blue Road",
+      "aliases": [],
+      "season": null,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 9088290,
+        "imdb": "tt38336631",
+        "shikimori": null,
+        "tvdb": 460319,
+        "tvmaze": 89972
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "fact",
       "studio": "AniDUB",
       "studio_key": "anidub",
       "title": "Вне закона: Скрытые легенды",
@@ -4831,7 +4731,29 @@
     },
     {
       "date": "2026-12-05",
-      "kind": "expected",
+      "kind": "fact",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Блич",
+      "title_key": "блич",
+      "title_orig": "Bleach",
+      "aliases": [
+        "Bleach"
+      ],
+      "season": null,
+      "episode": 360,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 258621,
+        "imdb": "tt0434665",
+        "shikimori": 269,
+        "tvdb": 74796,
+        "tvmaze": 1905
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "fact",
       "studio": "AniLiberty",
       "studio_key": "aniliberty",
       "title": "Ледяная стена 2",
@@ -4842,6 +4764,24 @@
       ],
       "season": null,
       "episode": 10,
+      "type": "series",
+      "ids": {
+        "shikimori": 64534
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "expected",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Ледяная стена 2",
+      "title_key": "ледяная стена 2",
+      "title_orig": "Koori no Jouheki 2nd Season",
+      "aliases": [
+        "Koori no Jouheki 2nd Season"
+      ],
+      "season": null,
+      "episode": 11,
       "type": "series",
       "ids": {
         "shikimori": 64534
@@ -4907,7 +4847,7 @@
     },
     {
       "date": "2026-12-05",
-      "kind": "expected",
+      "kind": "fact",
       "studio": "AnimeVost",
       "studio_key": "animevost",
       "title": "Военная хроника Ромелии",
@@ -4989,7 +4929,7 @@
     },
     {
       "date": "2026-12-05",
-      "kind": "expected",
+      "kind": "fact",
       "studio": "AnimeVost",
       "studio_key": "animevost",
       "title": "Переродившаяся великая святая скрывает, что она святая",
@@ -5029,7 +4969,7 @@
     },
     {
       "date": "2026-12-05",
-      "kind": "expected",
+      "kind": "fact",
       "studio": "AnimeVost",
       "studio_key": "animevost",
       "title": "Шальной последний босс явился!",
@@ -5110,6 +5050,42 @@
     {
       "date": "2026-12-05",
       "kind": "fact",
+      "studio": "New Horizons",
+      "studio_key": "new horizons",
+      "title": "Во всеоружии: Сила артефактов",
+      "title_key": "во всеоружии сила артефактов",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43691353",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "fact",
+      "studio": "OnWave",
+      "studio_key": "onwave",
+      "title": "Маска вермильона",
+      "title_key": "маска вермильона",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 9,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41153966",
+        "shikimori": 61999
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Гордость и предубеждение",
@@ -5129,7 +5105,7 @@
     },
     {
       "date": "2026-12-05",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Человек с мешком",
@@ -5142,6 +5118,90 @@
       "episode": null,
       "type": "movie",
       "ids": {}
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "fact",
+      "studio": "SHIZA Project",
+      "studio_key": "shiza project",
+      "title": "Ледяная стена 2",
+      "title_key": "ледяная стена 2",
+      "title_orig": "Koori no Jouheki 2nd Season",
+      "aliases": [],
+      "season": 2,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "shikimori": 64534
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "fact",
+      "studio": "SOFTBOX",
+      "studio_key": "softbox",
+      "title": "Хороший партнер 2",
+      "title_key": "хороший партнер 2",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 5,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "fact",
+      "studio": "Silver AniAge",
+      "studio_key": "silver aniage",
+      "title": "Благословение",
+      "title_key": "благословение",
+      "title_orig": null,
+      "aliases": [
+        "blagoslovenie"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "shikimori": 53286
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "fact",
+      "studio": "Silver AniAge",
+      "studio_key": "silver aniage",
+      "title": "Мурсьелаго",
+      "title_key": "мурсьелаго",
+      "title_orig": null,
+      "aliases": [
+        "murselago"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "shikimori": 64555
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "fact",
+      "studio": "Silver AniAge",
+      "studio_key": "silver aniage",
+      "title": "Перо, наручники и гражданский брак",
+      "title_key": "перо наручники и гражданский брак",
+      "title_orig": null,
+      "aliases": [
+        "pero naruchniki i grazhdanskij brak"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "shikimori": 63970
+      }
     },
     {
       "date": "2026-12-05",
@@ -5159,6 +5219,82 @@
       "type": "movie",
       "ids": {
         "shikimori": 64600
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "fact",
+      "studio": "Silver AniAge",
+      "studio_key": "silver aniage",
+      "title": "Рубеж Шангри-Ла: Любитель игрошлака бросает вызов топ-игре",
+      "title_key": "рубеж шангри ла любитель игрошлака бросает вызов топ игре",
+      "title_orig": null,
+      "aliases": [
+        "rubezh shangri la ljubitel igroshlaka brosaet vyzov top igre"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "shikimori": 52347
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "fact",
+      "studio": "Silver AniAge",
+      "studio_key": "silver aniage",
+      "title": "Содержанец принцессы-рыцаря",
+      "title_key": "содержанец принцессы рыцаря",
+      "title_orig": null,
+      "aliases": [
+        "soderzhanec princessy rycarja"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43691490",
+        "shikimori": 61015
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "fact",
+      "studio": "Silver AniAge",
+      "studio_key": "silver aniage",
+      "title": "Тигровый дрозд: Проект «Дрозд»",
+      "title_key": "тигровый дрозд проект дрозд",
+      "title_orig": null,
+      "aliases": [
+        "tigrovyj drozd proekt drozd"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "shikimori": 64608
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "fact",
+      "studio": "Silver AniAge",
+      "studio_key": "silver aniage",
+      "title": "Эта девушка милая... но опасная?",
+      "title_key": "эта девушка милая но опасная",
+      "title_orig": null,
+      "aliases": [
+        "jeta devushka milaja no opasnaja"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43691472",
+        "shikimori": 63174
       }
     },
     {
@@ -5196,6 +5332,23 @@
         "imdb": "tt38353724",
         "shikimori": 61072
       }
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "fact",
+      "studio": "Viruse Project",
+      "studio_key": "viruse project",
+      "title": "Существо зашевелилось",
+      "title_key": "существо зашевелилось",
+      "title_orig": "A Creature Was Stirring",
+      "aliases": [
+        "A Creature Was Stirring",
+        "sushchestvo zashevelilos a creature was stirring 2023"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {}
     },
     {
       "date": "2026-12-05",
@@ -5813,7 +5966,7 @@
     },
     {
       "date": "2026-12-06",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "12 12 12",
@@ -5835,7 +5988,7 @@
     },
     {
       "date": "2026-12-06",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Герб демонов",
@@ -5855,7 +6008,7 @@
     },
     {
       "date": "2026-12-06",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Гордость и предубеждение",
@@ -5875,7 +6028,7 @@
     },
     {
       "date": "2026-12-06",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Клиника 2026",
@@ -5891,7 +6044,7 @@
     },
     {
       "date": "2026-12-06",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Король Талсы",
@@ -5911,7 +6064,7 @@
     },
     {
       "date": "2026-12-06",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Невероятные приключения ДжоДжо: Гонка «Стальной шар»",
@@ -5931,7 +6084,7 @@
     },
     {
       "date": "2026-12-06",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Ноктюрн",
@@ -5951,7 +6104,7 @@
     },
     {
       "date": "2026-12-06",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Перси Джексон и Олимпийцы",
@@ -6507,7 +6660,7 @@
     },
     {
       "date": "2026-12-07",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Бегущий по лезвию 2099",
@@ -6529,7 +6682,7 @@
     },
     {
       "date": "2026-12-07",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Свадьба светлячков",
@@ -6549,7 +6702,7 @@
     },
     {
       "date": "2026-12-07",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Токийские мстители",
@@ -6775,7 +6928,7 @@
     },
     {
       "date": "2026-12-08",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Военная хроника Ромелии",
@@ -6795,7 +6948,7 @@
     },
     {
       "date": "2026-12-08",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Гордость и предубеждение",
@@ -6815,7 +6968,7 @@
     },
     {
       "date": "2026-12-08",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Институт",
@@ -6835,7 +6988,7 @@
     },
     {
       "date": "2026-12-08",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Перси Джексон и Олимпийцы",
@@ -7465,7 +7618,7 @@
     },
     {
       "date": "2026-12-09",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Бегущий по лезвию 2099",
@@ -7679,7 +7832,7 @@
     },
     {
       "date": "2026-12-10",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Гордость и предубеждение",
@@ -7699,7 +7852,7 @@
     },
     {
       "date": "2026-12-10",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Убийства в одном здании",
@@ -8025,7 +8178,7 @@
     },
     {
       "date": "2026-12-11",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Бегущий по лезвию 2099",
@@ -8047,7 +8200,7 @@
     },
     {
       "date": "2026-12-11",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Гордость и предубеждение",
@@ -8067,7 +8220,7 @@
     },
     {
       "date": "2026-12-11",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Король гольфа",
@@ -8087,7 +8240,7 @@
     },
     {
       "date": "2026-12-11",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Красная река",
@@ -8107,7 +8260,7 @@
     },
     {
       "date": "2026-12-11",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Плохая обезьяна",
@@ -8129,7 +8282,7 @@
     },
     {
       "date": "2026-12-11",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Рассекая небосвод",
@@ -8308,6 +8461,26 @@
       "kind": "expected",
       "studio": "AnimeVost",
       "studio_key": "animevost",
+      "title": "Военная хроника Ромелии",
+      "title_key": "военная хроника ромелии",
+      "title_orig": "Romelia Senki",
+      "aliases": [
+        "Romelia Senki"
+      ],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt42727894",
+        "shikimori": 59787
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "expected",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
       "title": "Маска вермильона",
       "title_key": "маска вермильона",
       "title_orig": "Shuiro no Kamen",
@@ -8325,7 +8498,47 @@
     },
     {
       "date": "2026-12-12",
-      "kind": "fact",
+      "kind": "expected",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Переродившаяся великая святая скрывает, что она святая",
+      "title_key": "переродившаяся великая святая скрывает что она святая",
+      "title_orig": "Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu",
+      "aliases": [
+        "Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu"
+      ],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 14214094,
+        "imdb": "tt38939893",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "expected",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Шальной последний босс явился!",
+      "title_key": "шальной последний босс явился",
+      "title_orig": "Yasei no Last Boss ga Arawareta! 2nd Season",
+      "aliases": [
+        "Yasei no Last Boss ga Arawareta! 2nd Season"
+      ],
+      "season": 2,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 13323555,
+        "imdb": "tt33258199",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Гордость и предубеждение",
@@ -8345,7 +8558,7 @@
     },
     {
       "date": "2026-12-12",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Клара и солнце",
@@ -8361,7 +8574,7 @@
     },
     {
       "date": "2026-12-13",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "12 12 12",
@@ -8383,7 +8596,7 @@
     },
     {
       "date": "2026-12-13",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Бегущий по лезвию 2099",
@@ -8405,7 +8618,7 @@
     },
     {
       "date": "2026-12-13",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Герб демонов",
@@ -8425,7 +8638,7 @@
     },
     {
       "date": "2026-12-13",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Король Талсы",
@@ -8445,7 +8658,7 @@
     },
     {
       "date": "2026-12-13",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Ноктюрн",
@@ -8465,7 +8678,7 @@
     },
     {
       "date": "2026-12-13",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Перси Джексон и Олимпийцы",
@@ -8487,7 +8700,7 @@
     },
     {
       "date": "2026-12-13",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Убийство Джонбенет Рэмси",
@@ -8503,7 +8716,7 @@
     },
     {
       "date": "2026-12-14",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Свадьба светлячков",
@@ -8523,7 +8736,7 @@
     },
     {
       "date": "2026-12-14",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Токийские мстители",
@@ -8543,7 +8756,7 @@
     },
     {
       "date": "2026-12-14",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Убийство Джонбенет Рэмси",
@@ -8559,7 +8772,7 @@
     },
     {
       "date": "2026-12-15",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Бегущий по лезвию 2099",
@@ -8581,7 +8794,7 @@
     },
     {
       "date": "2026-12-15",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Военная хроника Ромелии",
@@ -8601,7 +8814,7 @@
     },
     {
       "date": "2026-12-15",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Институт",
@@ -8621,7 +8834,7 @@
     },
     {
       "date": "2026-12-15",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Перси Джексон и Олимпийцы",
@@ -8643,7 +8856,7 @@
     },
     {
       "date": "2026-12-15",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Убийство Джонбенет Рэмси",
@@ -8659,7 +8872,7 @@
     },
     {
       "date": "2026-12-16",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Убийство Джонбенет Рэмси",
@@ -8675,7 +8888,7 @@
     },
     {
       "date": "2026-12-17",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Клиника 2026",
@@ -8691,7 +8904,7 @@
     },
     {
       "date": "2026-12-17",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Убийства в одном здании",
@@ -8731,7 +8944,7 @@
     },
     {
       "date": "2026-12-18",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Король гольфа",
@@ -8751,7 +8964,7 @@
     },
     {
       "date": "2026-12-18",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Красная река",
@@ -8771,7 +8984,7 @@
     },
     {
       "date": "2026-12-18",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Плохая обезьяна",
@@ -8793,7 +9006,7 @@
     },
     {
       "date": "2026-12-18",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Рассекая небосвод",
@@ -8813,7 +9026,7 @@
     },
     {
       "date": "2026-12-18",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Убийство Джонбенет Рэмси",
@@ -8829,7 +9042,7 @@
     },
     {
       "date": "2026-12-19",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Бэтмен: Падение рыцаря. Часть 2 – Рыцарский поход",
@@ -8845,7 +9058,7 @@
     },
     {
       "date": "2026-12-19",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Третий лишний. Анимационный сериал",
@@ -8861,7 +9074,7 @@
     },
     {
       "date": "2026-12-19",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Убийство Джонбенет Рэмси",
@@ -8877,7 +9090,7 @@
     },
     {
       "date": "2026-12-20",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "12 12 12",
@@ -8899,7 +9112,7 @@
     },
     {
       "date": "2026-12-20",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Герб демонов",
@@ -8919,7 +9132,7 @@
     },
     {
       "date": "2026-12-20",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Король Талсы",
@@ -8939,7 +9152,7 @@
     },
     {
       "date": "2026-12-20",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Король Фриско",
@@ -8959,7 +9172,7 @@
     },
     {
       "date": "2026-12-20",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Ноктюрн",
@@ -8979,7 +9192,7 @@
     },
     {
       "date": "2026-12-20",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Третий лишний. Анимационный сериал",
@@ -8995,7 +9208,7 @@
     },
     {
       "date": "2026-12-20",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Убийство Джонбенет Рэмси",
@@ -9011,7 +9224,7 @@
     },
     {
       "date": "2026-12-21",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Король Фриско",
@@ -9031,7 +9244,7 @@
     },
     {
       "date": "2026-12-21",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Рэй Ганн",
@@ -9047,7 +9260,7 @@
     },
     {
       "date": "2026-12-21",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Свадьба светлячков",
@@ -9067,7 +9280,7 @@
     },
     {
       "date": "2026-12-21",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Токийские мстители",
@@ -9087,7 +9300,7 @@
     },
     {
       "date": "2026-12-21",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Третий лишний. Анимационный сериал",
@@ -9103,7 +9316,7 @@
     },
     {
       "date": "2026-12-21",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Убийство Джонбенет Рэмси",
@@ -9119,7 +9332,7 @@
     },
     {
       "date": "2026-12-22",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Военная хроника Ромелии",
@@ -9139,7 +9352,7 @@
     },
     {
       "date": "2026-12-22",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Институт",
@@ -9159,7 +9372,7 @@
     },
     {
       "date": "2026-12-22",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Третий лишний. Анимационный сериал",
@@ -9175,7 +9388,7 @@
     },
     {
       "date": "2026-12-23",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Третий лишний. Анимационный сериал",
@@ -9191,7 +9404,7 @@
     },
     {
       "date": "2026-12-24",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Третий лишний. Анимационный сериал",
@@ -9207,7 +9420,7 @@
     },
     {
       "date": "2026-12-24",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Убийства в одном здании",
@@ -9227,7 +9440,7 @@
     },
     {
       "date": "2026-12-25",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Король гольфа",
@@ -9247,7 +9460,7 @@
     },
     {
       "date": "2026-12-25",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Плохая обезьяна",
@@ -9269,7 +9482,7 @@
     },
     {
       "date": "2026-12-25",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Рассекая небосвод",
@@ -9289,7 +9502,7 @@
     },
     {
       "date": "2026-12-25",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Третий лишний. Анимационный сериал",
@@ -9305,7 +9518,7 @@
     },
     {
       "date": "2026-12-26",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Третий лишний. Анимационный сериал",
@@ -9321,7 +9534,7 @@
     },
     {
       "date": "2026-12-26",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Эмили в Париже",
@@ -9343,7 +9556,7 @@
     },
     {
       "date": "2026-12-27",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "12 12 12",
@@ -9365,7 +9578,7 @@
     },
     {
       "date": "2026-12-27",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Герб демонов",
@@ -9385,7 +9598,7 @@
     },
     {
       "date": "2026-12-27",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Король Фриско",
@@ -9405,7 +9618,7 @@
     },
     {
       "date": "2026-12-27",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Ноктюрн",
@@ -9425,7 +9638,7 @@
     },
     {
       "date": "2026-12-27",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Эмили в Париже",
@@ -9447,7 +9660,7 @@
     },
     {
       "date": "2026-12-28",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Новые похождения Клиффа Бута",
@@ -9463,7 +9676,7 @@
     },
     {
       "date": "2026-12-28",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Свадьба светлячков",
@@ -9483,7 +9696,7 @@
     },
     {
       "date": "2026-12-28",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Токийские мстители",
@@ -9503,7 +9716,7 @@
     },
     {
       "date": "2026-12-28",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Эмили в Париже",
@@ -9525,7 +9738,7 @@
     },
     {
       "date": "2026-12-29",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Институт",
@@ -9545,7 +9758,7 @@
     },
     {
       "date": "2026-12-29",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Эмили в Париже",
@@ -9567,7 +9780,7 @@
     },
     {
       "date": "2026-12-30",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Эмили в Париже",
@@ -9589,7 +9802,7 @@
     },
     {
       "date": "2026-12-31",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Убийства в одном здании",
@@ -9609,7 +9822,7 @@
     },
     {
       "date": "2026-12-31",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Эмили в Париже",
@@ -9631,7 +9844,7 @@
     },
     {
       "date": "2027-01-03",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Герб демонов",
@@ -9651,7 +9864,7 @@
     },
     {
       "date": "2027-01-03",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Король гольфа",
@@ -9671,7 +9884,7 @@
     },
     {
       "date": "2027-01-03",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Плохая обезьяна",
@@ -9693,7 +9906,7 @@
     },
     {
       "date": "2027-01-03",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Рассекая небосвод",
@@ -9713,7 +9926,7 @@
     },
     {
       "date": "2027-01-03",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Эмили в Париже",
@@ -9735,7 +9948,7 @@
     },
     {
       "date": "2027-01-04",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Король Фриско",
@@ -9755,7 +9968,7 @@
     },
     {
       "date": "2027-01-04",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Эмили в Париже",
@@ -9777,7 +9990,7 @@
     },
     {
       "date": "2027-01-05",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Эмили в Париже",
@@ -9799,7 +10012,7 @@
     },
     {
       "date": "2027-01-06",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Эмили в Париже",
@@ -9821,7 +10034,7 @@
     },
     {
       "date": "2027-01-07",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Убийства в одном здании",
@@ -9841,7 +10054,7 @@
     },
     {
       "date": "2027-01-08",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Плохая обезьяна",
@@ -9863,7 +10076,7 @@
     },
     {
       "date": "2027-01-08",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Рассекая небосвод",
@@ -9883,7 +10096,7 @@
     },
     {
       "date": "2027-01-10",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Герб демонов",
@@ -9903,7 +10116,7 @@
     },
     {
       "date": "2027-01-10",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Король Фриско",
@@ -9923,7 +10136,7 @@
     },
     {
       "date": "2027-01-14",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Убийства в одном здании",
@@ -9943,7 +10156,7 @@
     },
     {
       "date": "2027-01-15",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Плохая обезьяна",
@@ -9965,7 +10178,7 @@
     },
     {
       "date": "2027-01-15",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Рассекая небосвод",
@@ -9985,7 +10198,7 @@
     },
     {
       "date": "2027-01-17",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Герб демонов",
@@ -10005,7 +10218,7 @@
     },
     {
       "date": "2027-01-17",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Король Фриско",
@@ -10025,7 +10238,7 @@
     },
     {
       "date": "2027-01-21",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Убийства в одном здании",
@@ -10045,7 +10258,7 @@
     },
     {
       "date": "2027-01-22",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Плохая обезьяна",
@@ -10067,7 +10280,7 @@
     },
     {
       "date": "2027-01-24",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Король Фриско",
@@ -10087,7 +10300,7 @@
     },
     {
       "date": "2027-01-28",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Убийства в одном здании",
@@ -10107,7 +10320,7 @@
     },
     {
       "date": "2027-01-29",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Плохая обезьяна",
@@ -10129,7 +10342,7 @@
     },
     {
       "date": "2027-01-31",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Король Фриско",
@@ -10149,7 +10362,7 @@
     },
     {
       "date": "2027-02-04",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Убийства в одном здании",
@@ -10169,7 +10382,7 @@
     },
     {
       "date": "2027-02-05",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Плохая обезьяна",
@@ -10191,7 +10404,7 @@
     },
     {
       "date": "2027-02-11",
-      "kind": "fact",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Убийства в одном здании",
