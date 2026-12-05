@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-05T06:26:34Z",
+  "generated_at": "2026-12-05T12:26:52Z",
   "rows": [
     {
       "date": "2026-11-28",
@@ -132,26 +132,6 @@
         "shikimori": 56733,
         "tvdb": 440056,
         "tvmaze": 93848
-      }
-    },
-    {
-      "date": "2026-11-28",
-      "kind": "fact",
-      "studio": "AnimeVost",
-      "studio_key": "animevost",
-      "title": "Маска вермильона",
-      "title_key": "маска вермильона",
-      "title_orig": "Shuiro no Kamen",
-      "aliases": [
-        "Shuiro no Kamen"
-      ],
-      "season": null,
-      "episode": 8,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt41153966",
-        "shikimori": 61999
       }
     },
     {
@@ -4620,6 +4600,24 @@
       "kind": "fact",
       "studio": "AniBaza",
       "studio_key": "anibaza",
+      "title": "Невероятное приключение ДжоДжо: Гонка «Стальной шар»",
+      "title_key": "невероятное приключение джоджо гонка стальной шар",
+      "title_orig": "Steel Ball Run: JoJo no Kimyou na Bouken",
+      "aliases": [],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt38268282",
+        "shikimori": 61469
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "fact",
+      "studio": "AniBaza",
+      "studio_key": "anibaza",
       "title": "Некий ITEM тёмной стороны",
       "title_key": "некий item темной стороны",
       "title_orig": "Toaru Anbu no Item",
@@ -4951,7 +4949,7 @@
     },
     {
       "date": "2026-12-05",
-      "kind": "expected",
+      "kind": "fact",
       "studio": "AnimeVost",
       "studio_key": "animevost",
       "title": "Маска вермильона",
@@ -5051,6 +5049,24 @@
     },
     {
       "date": "2026-12-05",
+      "kind": "fact",
+      "studio": "Dream Cast",
+      "studio_key": "dream cast",
+      "title": "Свадьба светлячков",
+      "title_key": "свадьба светлячков",
+      "title_orig": "Hotaru no Yomeiri",
+      "aliases": [],
+      "season": null,
+      "episode": 9,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt39394153",
+        "shikimori": 63293
+      }
+    },
+    {
+      "date": "2026-12-05",
       "kind": "expected",
       "studio": "FumoDub",
       "studio_key": "fumodub",
@@ -5126,6 +5142,24 @@
       "episode": null,
       "type": "movie",
       "ids": {}
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "fact",
+      "studio": "Silver AniAge",
+      "studio_key": "silver aniage",
+      "title": "Рана и бинт",
+      "title_key": "рана и бинт",
+      "title_orig": null,
+      "aliases": [
+        "rana i bint"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "shikimori": 64600
+      }
     },
     {
       "date": "2026-12-05",
@@ -8267,6 +8301,26 @@
         "kinopoisk": 8314105,
         "imdb": "tt32344704",
         "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "expected",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Маска вермильона",
+      "title_key": "маска вермильона",
+      "title_orig": "Shuiro no Kamen",
+      "aliases": [
+        "Shuiro no Kamen"
+      ],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41153966",
+        "shikimori": 61999
       }
     },
     {
