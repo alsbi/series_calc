@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-05T00:52:59Z",
+  "generated_at": "2026-12-05T06:26:34Z",
   "rows": [
     {
       "date": "2026-11-28",
@@ -450,24 +450,6 @@
         "kinopoisk": null,
         "imdb": "tt41153966",
         "shikimori": 61999
-      }
-    },
-    {
-      "date": "2026-11-29",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Шальной последний босс явился!",
-      "title_key": "шальной последний босс явился",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": 13323555,
-        "imdb": "tt33258199",
-        "shikimori": null
       }
     },
     {
@@ -1395,172 +1377,6 @@
       "kind": "fact",
       "studio": "AniDUB",
       "studio_key": "anidub",
-      "title": "Ао Аши",
-      "title_key": "ао аши",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {}
-    },
-    {
-      "date": "2026-11-30",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Великий король Мунму",
-      "title_key": "великий король мунму",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt42152429",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Голубая шкатулка",
-      "title_key": "голубая шкатулка",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": 6353148,
-        "imdb": "tt32639706",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Драгонболл: Супер - Бирус",
-      "title_key": "драгонболл супер бирус",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {}
-    },
-    {
-      "date": "2026-11-30",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Дядечка, которому нравятся милые вещи",
-      "title_key": "дядечка которому нравятся милые вещи",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "shikimori": 62907
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Издалека",
-      "title_key": "издалека",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt43691315",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Операция: Семейка Ёдзакура",
-      "title_key": "операция семейка едзакура",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt31131310",
-        "shikimori": 53865
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Отель для нелюдей",
-      "title_key": "отель для нелюдей",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt35995459",
-        "shikimori": 60260
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Перерождение в аристократа со способностью анализа",
-      "title_key": "перерождение в аристократа со способностью анализа",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": 6361110,
-        "imdb": "tt31975847",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Путь аса: Акт 2",
-      "title_key": "путь аса акт 2",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {}
-    },
-    {
-      "date": "2026-11-30",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
       "title": "Сага о Маленькой Девочке",
       "title_key": "сага о маленькой девочке",
       "title_orig": null,
@@ -1587,20 +1403,6 @@
         "imdb": "tt49692512",
         "shikimori": null
       }
-    },
-    {
-      "date": "2026-11-30",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Я очнулся будучи пилотом сильнейшего космического корабля, а потому решил стать межгалактическим наёмником",
-      "title_key": "я очнулся будучи пилотом сильнейшего космического корабля а потому решил стать межгалактическим наемником",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {}
     },
     {
       "date": "2026-11-30",
@@ -4829,6 +4631,204 @@
         "kinopoisk": null,
         "imdb": "tt41295083",
         "shikimori": 61014
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Вне закона: Скрытые легенды",
+      "title_key": "вне закона скрытые легенды",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Герб демонов",
+      "title_key": "герб демонов",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41054228",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Десять храбрецов Санада: Тени десяти ниндзя",
+      "title_key": "десять храбрецов санада тени десяти ниндзя",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Идеальная ложь",
+      "title_key": "идеальная ложь",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 14010691,
+        "imdb": "tt37439410",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Монолог фармацевта",
+      "title_key": "монолог фармацевта",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 5258557,
+        "imdb": "tt26743760",
+        "shikimori": 54492
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Невероятные приключения ДжоДжо: Гонка «Стальной шар»",
+      "title_key": "невероятные приключения джоджо гонка стальной шар",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Некий ITEM тёмной стороны",
+      "title_key": "некий item темной стороны",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41295083",
+        "shikimori": 61014
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Пожалуйста, простите моих младших братьев",
+      "title_key": "пожалуйста простите моих младших братьев",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41293320",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Свадьба светлячков",
+      "title_key": "свадьба светлячков",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt39394153",
+        "shikimori": 63293
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Токийские мстители: Битва трёх небожителей",
+      "title_key": "токийские мстители битва трех небожителей",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "shikimori": 59088
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Тёмный демон: Водопад Кэгон в Никко",
+      "title_key": "темный демон водопад кэгон в никко",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Хороший партнер",
+      "title_key": "хороший партнер",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 5900587,
+        "imdb": "tt32840498",
+        "shikimori": null
       }
     },
     {
