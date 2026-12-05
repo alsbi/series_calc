@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-05T20:17:20Z",
+  "generated_at": "2026-12-05T23:39:11Z",
   "rows": [
     {
       "date": "2026-11-28",
@@ -12724,6 +12724,24 @@
       "kind": "fact",
       "studio": "Dream Cast",
       "studio_key": "dream cast",
+      "title": "Магия вернувшегося должна быть особенной 2",
+      "title_key": "магия вернувшегося должна быть особенной 2",
+      "title_orig": "Kikansha no Mahou wa Tokubetsu desu 2nd Season",
+      "aliases": [],
+      "season": null,
+      "episode": 9,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5425339,
+        "imdb": "tt28313387",
+        "shikimori": 57612
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "fact",
+      "studio": "Dream Cast",
+      "studio_key": "dream cast",
       "title": "Свадьба светлячков",
       "title_key": "свадьба светлячков",
       "title_orig": "Hotaru no Yomeiri",
@@ -12786,6 +12804,50 @@
       "episode": 12,
       "type": "series",
       "ids": {}
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "fact",
+      "studio": "LostFilm",
+      "studio_key": "lostfilm",
+      "title": "Бегущий по лезвию 2099",
+      "title_key": "бегущий по лезвию 2099",
+      "title_orig": "Blade Runner 2099",
+      "aliases": [
+        "Blade Runner 2099"
+      ],
+      "season": 1,
+      "episode": 5,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4855987,
+        "imdb": "tt18224594",
+        "shikimori": null,
+        "tvdb": 424855,
+        "tvmaze": 60458
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "fact",
+      "studio": "LostFilm",
+      "studio_key": "lostfilm",
+      "title": "Черный снег",
+      "title_key": "черный снег",
+      "title_orig": "Black Snow",
+      "aliases": [
+        "Black Snow"
+      ],
+      "season": 1,
+      "episode": 3,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 154888,
+        "imdb": "tt0123450",
+        "shikimori": null,
+        "tvdb": 422279,
+        "tvmaze": 63510
+      }
     },
     {
       "date": "2026-12-05",
@@ -13213,6 +13275,20 @@
         "imdb": "tt43613803",
         "shikimori": 64459
       }
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "fact",
+      "studio": "КОМНАТА ДИДИ",
+      "studio_key": "комната диди",
+      "title": "Свадьба светлячков / Hotaru no Yomeiri",
+      "title_key": "свадьба светлячков hotaru no yomeiri",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 9,
+      "type": "series",
+      "ids": {}
     },
     {
       "date": "2026-12-05",
@@ -13953,6 +14029,20 @@
       "kind": "expected",
       "studio": "AniMaunt",
       "studio_key": "animaunt",
+      "title": "Это ты, нежданно-негаданно",
+      "title_key": "это ты нежданно негаданно",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 14,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-06",
+      "kind": "expected",
+      "studio": "AniMaunt",
+      "studio_key": "animaunt",
       "title": "Я очнулся будучи пилотом сильнейшего космического корабля, а потому решил стать межгалактическим наёмником",
       "title_key": "я очнулся будучи пилотом сильнейшего космического корабля а потому решил стать межгалактическим наемником",
       "title_orig": null,
@@ -14082,6 +14172,28 @@
     },
     {
       "date": "2026-12-06",
+      "kind": "fact",
+      "studio": "DorimЭ",
+      "studio_key": "dorimэ",
+      "title": "Идеальная ложь",
+      "title_key": "идеальная ложь",
+      "title_orig": null,
+      "aliases": [
+        "The Perfect Lie"
+      ],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 10371400,
+        "imdb": "tt47657141",
+        "shikimori": null,
+        "tvdb": 465701,
+        "tvmaze": 94682
+      }
+    },
+    {
+      "date": "2026-12-06",
       "kind": "expected",
       "studio": "FumoDub",
       "studio_key": "fumodub",
@@ -14136,6 +14248,24 @@
         "kinopoisk": null,
         "imdb": "tt43650323",
         "shikimori": 63509
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "kind": "fact",
+      "studio": "Kazoku Project",
+      "studio_key": "kazoku project",
+      "title": "Некий ITEM тёмной стороны",
+      "title_key": "некий item темной стороны",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 8,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41295083",
+        "shikimori": 61014
       }
     },
     {
@@ -18149,6 +18279,206 @@
       "kind": "expected",
       "studio": "Студийная Банда",
       "studio_key": "студийная банда",
+      "title": "В поисках зомби",
+      "title_key": "в поисках зомби",
+      "title_orig": null,
+      "aliases": [
+        "v poiskah zombi sezon 1"
+      ],
+      "season": 1,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43691424",
+        "shikimori": 62524
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Вершина силы",
+      "title_key": "вершина силы",
+      "title_orig": null,
+      "aliases": [
+        "vershina sily sezon 1"
+      ],
+      "season": 1,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt42487863",
+        "shikimori": 63764
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Военная хроника Ромелии",
+      "title_key": "военная хроника ромелии",
+      "title_orig": null,
+      "aliases": [
+        "voennaja hronika romelii sezon 1"
+      ],
+      "season": 1,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt42727894",
+        "shikimori": 59787
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Даже у студсовета есть косяки!",
+      "title_key": "даже у студсовета есть косяки",
+      "title_orig": null,
+      "aliases": [
+        "dazhe u studsoveta est kosjaki sezon 1"
+      ],
+      "season": 1,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43650242",
+        "shikimori": 61578
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Коллекционер ужасов",
+      "title_key": "коллекционер ужасов",
+      "title_orig": null,
+      "aliases": [
+        "kollekcioner uzhasov sezon 1"
+      ],
+      "season": 1,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt48391033",
+        "shikimori": 63053
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Магический исследователь",
+      "title_key": "магический исследователь",
+      "title_orig": null,
+      "aliases": [
+        "magicheskij issledovatel sezon 1"
+      ],
+      "season": 1,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41296506",
+        "shikimori": 56733
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Маска вермильона",
+      "title_key": "маска вермильона",
+      "title_orig": null,
+      "aliases": [
+        "maska vermilona sezon 1"
+      ],
+      "season": 1,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41153966",
+        "shikimori": 61999
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Одолженная мной магия будет принудительно изъята посредством возобновляемого кредита",
+      "title_key": "одолженная мной магия будет принудительно изъята посредством возобновляемого кредита",
+      "title_orig": null,
+      "aliases": [
+        "odolzhennaja mnoj magija budet prinuditelno izjata posredstvom vozobnovljaemogo kredita sezon 1"
+      ],
+      "season": 1,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43650419",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Переродившаяся великая святая скрывает, что она святая",
+      "title_key": "переродившаяся великая святая скрывает что она святая",
+      "title_orig": null,
+      "aliases": [
+        "pererodivshajasja velikaja svjataja skryvaet chto ona svjataja sezon 1"
+      ],
+      "season": 1,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 14214094,
+        "imdb": "tt38939893",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Семь рыцарей королевства Марронье",
+      "title_key": "семь рыцарей королевства марронье",
+      "title_orig": null,
+      "aliases": [
+        "sem rycarej korolevstva marrone sezon 1"
+      ],
+      "season": 1,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 14411895,
+        "imdb": "tt44757191",
+        "shikimori": 64326
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
       "title": "Сержант Кэроро",
       "title_key": "сержант кэроро",
       "title_orig": null,
@@ -18162,6 +18492,46 @@
         "kinopoisk": 255649,
         "imdb": "tt0781012",
         "shikimori": 2407
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Чёрный клевер",
+      "title_key": "черный клевер",
+      "title_orig": null,
+      "aliases": [
+        "chernyj klever sezon 2"
+      ],
+      "season": 2,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 1049731,
+        "imdb": "tt7441658",
+        "shikimori": 34572
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Шальной последний босс явился!",
+      "title_key": "шальной последний босс явился",
+      "title_orig": null,
+      "aliases": [
+        "shalnoj poslednij boss javilsja sezon 2"
+      ],
+      "season": 2,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 13323555,
+        "imdb": "tt33258199",
+        "shikimori": null
       }
     },
     {
@@ -18304,7 +18674,11 @@
       "season": 1,
       "episode": 1,
       "type": "series",
-      "ids": {}
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt31614143",
+        "shikimori": null
+      }
     },
     {
       "date": "2026-12-13",
@@ -18410,7 +18784,11 @@
       "season": 1,
       "episode": 2,
       "type": "series",
-      "ids": {}
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt31614143",
+        "shikimori": null
+      }
     },
     {
       "date": "2026-12-14",
@@ -18592,7 +18970,11 @@
       "season": 1,
       "episode": 3,
       "type": "series",
-      "ids": {}
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt31614143",
+        "shikimori": null
+      }
     },
     {
       "date": "2026-12-15",
@@ -18674,7 +19056,11 @@
       "season": 1,
       "episode": 4,
       "type": "series",
-      "ids": {}
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt31614143",
+        "shikimori": null
+      }
     },
     {
       "date": "2026-12-16",
@@ -18914,7 +19300,11 @@
       "season": 1,
       "episode": 5,
       "type": "series",
-      "ids": {}
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt31614143",
+        "shikimori": null
+      }
     },
     {
       "date": "2026-12-18",
@@ -19102,7 +19492,11 @@
       "season": 1,
       "episode": 6,
       "type": "series",
-      "ids": {}
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt31614143",
+        "shikimori": null
+      }
     },
     {
       "date": "2026-12-19",
@@ -19324,7 +19718,11 @@
       "season": 1,
       "episode": 7,
       "type": "series",
-      "ids": {}
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt31614143",
+        "shikimori": null
+      }
     },
     {
       "date": "2026-12-20",
@@ -19482,7 +19880,11 @@
       "season": 1,
       "episode": 8,
       "type": "series",
-      "ids": {}
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt31614143",
+        "shikimori": null
+      }
     },
     {
       "date": "2026-12-21",
@@ -21165,6 +21567,88 @@
         "tvdb": 364439,
         "tvmaze": 41632
       }
+    },
+    {
+      "date": "2027-01-04",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
+      "title": "Континент силы и духа",
+      "title_key": "континент силы и духа",
+      "title_orig": "灵武大陆",
+      "aliases": [],
+      "season": null,
+      "episode": 247,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43615608",
+        "shikimori": 59410
+      }
+    },
+    {
+      "date": "2027-01-04",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
+      "title": "Непревзойдённый духовный император",
+      "title_key": "непревзойденный духовный император",
+      "title_orig": "无上神帝",
+      "aliases": [],
+      "season": null,
+      "episode": 672,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2027-01-04",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
+      "title": "Пожиратель звёзд",
+      "title_key": "пожиратель звезд",
+      "title_orig": "吞噬星空",
+      "aliases": [],
+      "season": null,
+      "episode": 257,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4519776,
+        "imdb": "tt17050076",
+        "shikimori": 44218
+      }
+    },
+    {
+      "date": "2027-01-04",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
+      "title": "Противостоящий небесам",
+      "title_key": "противостоящий небесам",
+      "title_orig": "逆天至尊",
+      "aliases": [],
+      "season": null,
+      "episode": 581,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4962868,
+        "imdb": "tt15816496",
+        "shikimori": 49448
+      }
+    },
+    {
+      "date": "2027-01-04",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
+      "title": "Рассекая небеса",
+      "title_key": "рассекая небеса",
+      "title_orig": "一斩苍穹",
+      "aliases": [],
+      "season": null,
+      "episode": 25,
+      "type": "series",
+      "ids": {}
     },
     {
       "date": "2027-01-05",
